@@ -50,9 +50,11 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
       if (res.ok) {
         setSuccess(true);
       } else {
-        setErrorMessage(data.error || 'Failed to submit volunteer application. Please try again.');
+        setErrorMessage(
+          data.error || 'Failed to submit volunteer application. Please try again.'
+        );
       }
-    } catch (err) {
+    } catch {
       setErrorMessage('Network connection error. Please check your internet connection.');
     } finally {
       setIsSubmitting(false);
@@ -60,14 +62,28 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs animate-in fade-in">
-      <div className="bg-white border border-[#e0e3e8] rounded-2xl w-full max-w-lg overflow-hidden shadow-2xl relative max-h-[90vh] flex flex-col">
-        <div className="p-6 bg-[#012d1d] text-white flex justify-between items-center shrink-0">
-          <div className="flex items-center gap-2">
-            <UserPlus className="w-5 h-5 text-[#a1f4c8]" />
-            <h2 className="text-xl font-bold">Volunteer Registration</h2>
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="volunteer-modal-title"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#063D2E]/50 backdrop-blur-xs"
+    >
+      <div className="bg-white border border-[#DFE9E1] rounded-[26px] w-full max-w-lg overflow-hidden shadow-2xl relative max-h-[90vh] flex flex-col">
+        <div className="p-6 bg-[#063D2E] text-white flex justify-between items-center shrink-0">
+          <div className="flex items-center gap-2.5">
+            <div className="w-9 h-9 rounded-full bg-white/12 flex items-center justify-center">
+              <UserPlus className="w-4 h-4 text-[#E4F3E9]" />
+            </div>
+            <h2 id="volunteer-modal-title" className="font-display text-xl font-bold">
+              Volunteer Registration
+            </h2>
           </div>
-          <button onClick={handleClose} className="p-1 text-white/80 hover:text-white cursor-pointer" aria-label="Close Modal">
+          <button
+            type="button"
+            onClick={handleClose}
+            className="p-1.5 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+            aria-label="Close Modal"
+          >
             <X className="w-5 h-5" />
           </button>
         </div>
@@ -75,16 +91,20 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
         <div className="overflow-y-auto p-6">
           {success ? (
             <div className="p-4 text-center space-y-4">
-              <div className="w-12 h-12 bg-[#cee9d3] text-[#012d1d] rounded-full flex items-center justify-center mx-auto">
+              <div className="w-14 h-14 bg-[#E4F3E9] text-[#087A4B] rounded-full flex items-center justify-center mx-auto">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
-              <h3 className="text-2xl font-bold text-[#012d1d]">Welcome aboard!</h3>
-              <p className="text-sm text-[#414844]">
-                Thank you for applying to volunteer with Netaji Subhash Chandra Bose Seva Samity. Our coordinator will contact you shortly at <span className="font-semibold text-[#012d1d]">{email}</span>.
+              <h3 className="font-display text-2xl font-bold text-[#102D23]">
+                Welcome aboard!
+              </h3>
+              <p className="text-sm text-[#68736D] leading-relaxed">
+                Thank you for applying to volunteer with Netaji Subhash Chandra Bose Seva Samity. Our coordinator will contact you shortly at{' '}
+                <span className="font-semibold text-[#063D2E]">{email}</span>.
               </p>
               <button
+                type="button"
                 onClick={handleClose}
-                className="mt-4 px-6 py-2.5 bg-[#012d1d] text-white text-xs font-bold rounded-xl cursor-pointer hover:bg-[#1b4332] transition-colors"
+                className="mt-2 px-6 py-2.5 bg-[#063D2E] text-white text-xs font-bold rounded-full cursor-pointer hover:bg-[#087A4B] transition-colors"
               >
                 Close
               </button>
@@ -122,73 +142,103 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                <label
+                  htmlFor="volunteer-fullname"
+                  className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                >
                   Full Name
                 </label>
                 <input
+                  id="volunteer-fullname"
                   type="text"
                   required
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
-                  placeholder="Jane Doe"
-                  className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
+                  placeholder="Your Full Name"
+                  className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                  <label
+                    htmlFor="volunteer-email"
+                    className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                  >
                     Email
                   </label>
                   <input
+                    id="volunteer-email"
                     type="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="jane@example.com"
-                    className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
+                    placeholder="name@example.com"
+                    className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                  <label
+                    htmlFor="volunteer-phone"
+                    className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                  >
                     Phone Number
                   </label>
                   <input
+                    id="volunteer-phone"
                     type="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
+                    className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                <label
+                  htmlFor="volunteer-interest"
+                  className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                >
                   Primary Field Interest
                 </label>
                 <select
+                  id="volunteer-interest"
                   value={interestArea}
                   onChange={(e) => setInterestArea(e.target.value)}
-                  className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
+                  className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
                 >
-                  <option value="Winter Blanket & Relief Distribution">Winter Blanket & Relief Distribution</option>
-                  <option value="Blood Donation Camps & TMH Patient Welfare">Blood Donation Camps & TMH Patient Welfare</option>
-                  <option value="Daughters' Marriage Assistance Program">Daughters' Marriage Assistance Program</option>
-                  <option value="Disability & Vulnerable Community Aid">Disability & Vulnerable Community Aid</option>
-                  <option value="Community Events & Youth Mobilization">Community Events & Youth Mobilization</option>
+                  <option value="Winter Blanket & Relief Distribution">
+                    Winter Blanket &amp; Relief Distribution
+                  </option>
+                  <option value="Blood Donation Camps & TMH Patient Welfare">
+                    Blood Donation Camps &amp; TMH Patient Welfare
+                  </option>
+                  <option value="Daughters' Marriage Assistance Program">
+                    Daughters&apos; Marriage Assistance Program
+                  </option>
+                  <option value="Disability & Vulnerable Community Aid">
+                    Disability &amp; Vulnerable Community Aid
+                  </option>
+                  <option value="Community Events & Youth Mobilization">
+                    Community Events &amp; Youth Mobilization
+                  </option>
                 </select>
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                <label
+                  htmlFor="volunteer-availability"
+                  className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                >
                   Availability
                 </label>
                 <select
+                  id="volunteer-availability"
                   value={availability}
                   onChange={(e) => setAvailability(e.target.value)}
-                  className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
+                  className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
                 >
                   <option value="Weekends">Weekends Only</option>
                   <option value="Weekdays">Weekdays</option>
@@ -198,22 +248,26 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#012d1d] uppercase tracking-wider mb-1">
+                <label
+                  htmlFor="volunteer-notes"
+                  className="block text-xs font-bold text-[#063D2E] uppercase tracking-wider mb-1.5"
+                >
                   Additional Notes (Optional)
                 </label>
                 <textarea
+                  id="volunteer-notes"
                   rows={2}
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Share any past social work experience or specific skills..."
-                  className="w-full bg-[#f8f9fa] border border-[#c1c8c2] rounded-xl px-4 py-2 text-sm text-[#181c20] focus:ring-2 focus:ring-[#012d1d] focus:outline-none"
-                ></textarea>
+                  className="w-full bg-[#F8FAF8] border border-[#DFE9E1] rounded-xl px-4 py-2.5 text-sm text-[#102D23] focus:ring-2 focus:ring-[#063D2E] focus:bg-white focus:outline-none"
+                />
               </div>
 
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full mt-2 bg-[#012d1d] hover:bg-[#1b4332] text-white font-bold text-sm py-3 px-4 rounded-xl transition-colors cursor-pointer disabled:opacity-60"
+                className="w-full mt-2 bg-[#063D2E] hover:bg-[#087A4B] text-white font-semibold text-sm py-3.5 px-5 rounded-full transition-colors cursor-pointer disabled:opacity-60 shadow-sm"
               >
                 {isSubmitting ? 'Submitting Application...' : 'Complete Volunteer Signup'}
               </button>
@@ -224,4 +278,3 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
     </div>
   );
 };
-

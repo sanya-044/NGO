@@ -1,9 +1,13 @@
-export type PageTab = 'home' | 'about' | 'campaigns' | 'contact';
+export type PageTab = 'home' | 'about' | 'campaigns' | 'article' | 'contact';
+
+export type CampaignStatus = 'Ongoing' | 'Upcoming' | 'Completed';
 
 export interface Campaign {
   id: string;
   title: string;
   category: 'Education' | 'Health' | 'Environment' | 'Livelihood';
+  status?: CampaignStatus;
+  scheduleLabel?: string;
   description: string;
   imageUrl: string;
   imageAlt?: string;

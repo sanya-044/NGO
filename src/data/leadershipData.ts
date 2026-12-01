@@ -1,20 +1,49 @@
 import { Leader } from '../types';
 
-export const LEADERSHIP_MEMBERS: Leader[] = [
-  {
-    id: 'goutam-dey',
-    name: 'Goutam Dey',
-    role: 'Chairperson & Founder',
-    initials: 'GD',
-    bio: 'Founding leader who established the Samity in 2002 to lead grassroots social and medical relief across Jharkhand.'
-  },
+export const KEY_LEADERS: Leader[] = [
   {
     id: 'supriyo-bhattacharya',
-    name: 'Supriyo Bhattacharya',
+    name: 'Shri Supriyo Bhattacharya',
     role: 'National President',
     initials: 'SB',
-    bio: 'National President of the Foundation, JMM Central Secretary, and prominent public spokesperson championing community rights.'
+    imageUrl: '/images/supriyo-bhattacharya-portrait.jpg',
+    imageAlt: 'Shri Supriyo Bhattacharya — National President, Netaji Subhash Chandra Bose Seva Samity',
+    badges: ['Central President & Spokesperson, JMM', 'National President'],
+    bio: 'Central President & Spokesperson of the Jharkhand Mukti Morcha (JMM) and National President of Netaji Subhash Chandra Bose Seva Samity. Guiding the Samity’s statewide outreach, he champions community development, social justice, and youth empowerment across Jharkhand.',
   },
+  {
+    id: 'rakeshwar-pandey',
+    name: 'Shri Rakeshwar Pandey',
+    role: 'National Executive President',
+    initials: 'RP',
+    imageUrl: '/images/rakeshwar-pandey-portrait.jpg',
+    imageAlt: 'Shri Rakeshwar Pandey — National Executive President, Netaji Subhash Chandra Bose Seva Samity',
+    badges: ['National Executive President', 'President, INTUC Jharkhand', 'National Secretary, INTUC'],
+    bio: 'Prominent Indian trade union leader serving as the President of the Jharkhand branch of the Indian National Trade Union Congress (INTUC) and National Secretary of INTUC. Appointed National Executive President of the Samity, he brings decades of organizational leadership to advance education, healthcare, employment, and public welfare.',
+  },
+  {
+    id: 'gautam-de',
+    name: 'Shri Gautam De',
+    role: 'Founder & Social Worker',
+    initials: 'GD',
+    imageUrl: '/images/gautam-de-portrait.jpg',
+    imageAlt: 'Shri Gautam De — Founder, Netaji Subhash Chandra Bose Seva Samity',
+    badges: ['Founder (Est. 2002)', 'Social Worker, Jamshedpur'],
+    bio: 'Founder of Netaji Subhash Chandra Bose Seva Samity and dedicated social worker in Jamshedpur. Deeply moved by the hardships faced by underprivileged families, he established the Samity in 2002 and leads winter blanket drives, blood donation camps, Tata Main Hospital patient nutrition support, and marriage aid for daughters from marginalized households.',
+  },
+  {
+    id: 'babar-khan',
+    name: 'Shri Babar Khan',
+    role: 'National Vice President',
+    initials: 'BK',
+    imageUrl: '/images/babar-khan-portrait.jpg',
+    imageAlt: 'Shri Babar Khan — National Vice President, Netaji Subhash Chandra Bose Seva Samity',
+    badges: ['National Vice President', 'AIMIM MLA Candidate (Jamshedpur West)', 'Social Worker'],
+    bio: 'National Vice President of Netaji Subhash Chandra Bose Seva Samity, Jamshedpur social worker, and AIMIM MLA candidate from Jamshedpur West. Associated with the Samity since its 2002 inception, his grassroots leadership and dedication to social service strengthen humanitarian relief and community unity across East Singhbhum.',
+  },
+];
+
+export const GOVERNING_BODY_MEMBERS: Leader[] = [
   {
     id: 'anand-bihari-dubey',
     name: 'Anand Bihari Dubey',
@@ -26,40 +55,42 @@ export const LEADERSHIP_MEMBERS: Leader[] = [
       'Former Soldier, Indian Army',
       'President, East Singhbhum DCC',
       'Gen. Secretary, Jharkhand Boxing Association',
-      'VP, Jharkhand Olympic Association'
+      'VP, Jharkhand Olympic Association',
     ],
     bio: 'Distinguished public leader and founding inaugurator of the Samity in 2002. A former Indian Army soldier, President of East Singhbhum District Congress Committee, General Secretary of Jharkhand Boxing Association, and Vice President of Jharkhand Olympic Association, dedicated to youth empowerment, sports, and grassroots community welfare.',
     phone: ['+91 94311 72698', '+91 70040 88051'],
     email: 'anand2012.jsr@gmail.com',
     quote: 'Dreams are not what you see in sleep. Dreams are things which do not let you sleep.',
-    quoteAuthor: 'Dr. A.P.J. Abdul Kalam'
+    quoteAuthor: 'Dr. A.P.J. Abdul Kalam',
   },
   {
     id: 'durga-dey',
     name: 'Durga Dey',
     role: 'National Vice President',
     initials: 'DD',
-    bio: 'National Vice President championing women empowerment, marriage assistance for daughters of the poor, and child welfare.'
+    bio: 'National Vice President championing women empowerment, marriage assistance for daughters of the poor, and child welfare.',
   },
   {
     id: 'nantu-sarkar',
     name: 'Nantu Sarkar',
     role: 'National Secretary & Samaj Sevak',
     initials: 'NS',
-    bio: 'Dedicated social worker and National Secretary overseeing volunteer field operations and grassroots outreach.'
+    bio: 'Dedicated social worker and National Secretary overseeing volunteer field operations and grassroots outreach.',
   },
   {
     id: 'sourav-biswas',
     name: 'Sourav Biswas',
     role: 'National Spokesperson & Advisory Board',
     initials: 'SB',
-    bio: 'National Spokesperson, National Secretary, and member of the Advisory Board driving institutional collaborations.'
+    bio: 'National Spokesperson, National Secretary, and member of the Advisory Board driving institutional collaborations.',
   },
   {
-    id: 'soummodeep Dey',
+    id: 'soummodeep-dey',
     name: 'Soummodeep Dey',
     role: 'Co-Founder',
     initials: 'SD',
-    bio: 'Co-Founder spearheading youth mobilization, digital awareness, and strategic community development.'
-  }
+    bio: 'Co-Founder spearheading youth mobilization, digital awareness, and strategic community development.',
+  },
 ];
+
+export const LEADERSHIP_MEMBERS: Leader[] = [...KEY_LEADERS, ...GOVERNING_BODY_MEMBERS];

@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { PageTab } from '../types';
-import { ShieldCheck, Users } from 'lucide-react';
+import { Mail, MapPin, Phone, Users } from 'lucide-react';
 
 interface FooterProps {
   setActiveTab?: (tab: PageTab) => void;
@@ -17,88 +17,167 @@ export const Footer: React.FC<FooterProps> = () => {
   };
 
   return (
-    <footer className="w-full bg-[#f1f4f9] border-t border-[#e0e3e8] mt-16 text-[#181c20]">
-      <div className="max-w-[1200px] mx-auto px-4 md:px-10 py-16 grid grid-cols-1 md:grid-cols-4 gap-8">
-        <div className="col-span-1 md:col-span-1 space-y-3">
-          <div className="flex items-center gap-3 font-bold text-lg text-[#012d1d]">
-            <div className="w-10 h-10 rounded-full overflow-hidden bg-white shadow-xs border border-[#e0e3e8] shrink-0 p-0.5 flex items-center justify-center">
+    <footer className="relative z-10 w-full bg-gradient-to-b from-[#F8FAF8] to-[#F1F8F3] border-t border-[#DFE9E1] mt-16 text-[#102D23] overflow-hidden">
+      {/* Subtle architectural heritage silhouette on bottom-right matching reference layout */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 360 150"
+        className="hidden lg:block pointer-events-none absolute right-6 bottom-12 w-72 h-28 text-[#087A4B] opacity-[0.14]"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.3"
+      >
+        <path d="M20 140h320M45 140V88h55v52M100 140V64h160v76M260 140V88h55v52" />
+        <path d="M135 64V44c0-18 45-30 45-30s45 12 45 30v20" />
+        <path d="M180 4v10M60 88V72h25v16M275 88V72h25v16" />
+        <path d="M120 140v-32a12 12 0 0 1 24 0v32M168 140v-38a12 12 0 0 1 24 0v38M216 140v-32a12 12 0 0 1 24 0v32" />
+      </svg>
+
+      <div className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 py-12 md:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
+        {/* Brand Column */}
+        <div className="lg:col-span-4 space-y-3.5">
+          <div className="flex items-center gap-3 font-display font-bold text-base text-[#063D2E]">
+            <div className="w-11 h-11 rounded-full overflow-hidden bg-white shadow-xs border border-[#DFE9E1] shrink-0 p-0.5 flex items-center justify-center">
               <img
                 src="/images/netaji-logo.png"
                 alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
                 className="w-full h-full object-contain"
               />
             </div>
-            <span className="leading-tight">Netaji Subhash Chandra Bose Seva Samity</span>
+            <span className="leading-snug max-w-[230px]">
+              Netaji Subhash Chandra Bose Seva Samity
+            </span>
           </div>
-          <p className="text-sm text-[#414844] leading-relaxed">
-            © 2002 Netaji Subhash Chandra Bose Seva Samity. Established in 2002. Dedicated to selfless grassroots community service, healthcare relief, and empowering marginalized families.
+          <p className="text-sm text-[#68736D] leading-relaxed max-w-xs">
+            Dedicated to social welfare, community service and a better tomorrow since 2002.
           </p>
         </div>
 
-        <div className="col-span-1 space-y-2">
-          <h3 className="font-semibold text-sm text-[#012d1d] uppercase tracking-wider">Navigation</h3>
-          <ul className="space-y-2 text-sm text-[#414844]">
+        {/* Quick Links */}
+        <div className="lg:col-span-2 space-y-3">
+          <h3 className="font-display font-bold text-xs text-[#063D2E] uppercase tracking-wider">
+            Quick Links
+          </h3>
+          <ul className="space-y-2 text-sm text-[#68736D]">
             <li>
-              <Link href="/" onClick={handleScroll} className="hover:text-[#012d1d] cursor-pointer">
-                Home Page
+              <Link href="/" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Home
               </Link>
             </li>
             <li>
-              <Link href="/about" onClick={handleScroll} className="hover:text-[#012d1d] cursor-pointer">
-                About Our Mission
+              <Link href="/about" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                About
               </Link>
             </li>
             <li>
-              <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#012d1d] cursor-pointer">
-                Active Campaigns
+              <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Campaigns
               </Link>
             </li>
             <li>
-              <Link href="/contact" onClick={handleScroll} className="hover:text-[#012d1d] cursor-pointer">
-                Contact Us
+              <Link href="/article" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Article
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Contact
               </Link>
             </li>
           </ul>
         </div>
 
-        <div className="col-span-1 space-y-2">
-          <h3 className="font-semibold text-sm text-[#012d1d] uppercase tracking-wider">Resources & Trust</h3>
-          <ul className="space-y-2 text-sm text-[#414844]">
+        {/* Our Campaigns */}
+        <div className="lg:col-span-3 space-y-3">
+          <h3 className="font-display font-bold text-xs text-[#063D2E] uppercase tracking-wider">
+            Our Campaigns
+          </h3>
+          <ul className="space-y-2 text-sm text-[#68736D]">
             <li>
-              <Link href="/contact" onClick={handleScroll} className="hover:text-[#012d1d] cursor-pointer">
-                Volunteer Portal
+              <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Winter Blanket Drive
               </Link>
             </li>
             <li>
-              <Link href="/privacy" className="hover:text-[#012d1d] cursor-pointer">
+              <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Blood Donation Support
+              </Link>
+            </li>
+            <li>
+              <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Marriage Assistance
+              </Link>
+            </li>
+            <li>
+              <Link href="/privacy" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
                 Privacy Policy
               </Link>
             </li>
             <li>
-              <Link href="/terms" className="hover:text-[#012d1d] cursor-pointer">
+              <Link href="/terms" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
                 Terms of Service
               </Link>
             </li>
           </ul>
         </div>
 
-        <div className="col-span-1 space-y-4">
-          <h3 className="font-semibold text-sm text-[#012d1d] uppercase tracking-wider">Support Our Mission</h3>
-          <p className="text-xs text-[#414844]">
-            Our grassroots initiatives are backed by dedicated volunteers and verified community impact statements.
+        {/* Contact Us */}
+        <div className="lg:col-span-3 space-y-3.5">
+          <h3 className="font-display font-bold text-xs text-[#063D2E] uppercase tracking-wider">
+            Contact Us
+          </h3>
+          <p className="text-sm text-[#68736D]">
+            Together for a better society.
           </p>
-          <Link
-            href="/contact"
-            onClick={handleScroll}
-            className="w-full bg-[#012d1d] text-white hover:bg-[#1b4332] font-semibold text-sm py-2.5 px-4 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-xs"
-          >
-            <Users className="w-4 h-4 text-[#a1f4c8]" />
-            <span>Join as Volunteer</span>
-          </Link>
-          <div className="flex items-center gap-1.5 text-xs text-[#717973]">
-            <ShieldCheck className="w-4 h-4 text-[#116c4a]" />
-            <span>Grassroots Welfare Society • Est. 2002</span>
+          <p className="text-xs text-[#68736D] leading-relaxed">
+            Simul Road, Tinplate, Golmuri, Jamshedpur, Jharkhand – 831001
+          </p>
+          <div className="flex items-center gap-2.5 pt-1">
+            <a
+              href="tel:+917667936652"
+              aria-label="Call Office"
+              title="+91 7667936652"
+              className="w-8 h-8 rounded-full bg-[#063D2E] hover:bg-[#087A4B] text-white flex items-center justify-center transition-colors shadow-2xs"
+            >
+              <Phone className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="mailto:netajisubhasbosesevasamiti@gmail.com"
+              aria-label="Email Office"
+              title="netajisubhasbosesevasamiti@gmail.com"
+              className="w-8 h-8 rounded-full bg-[#063D2E] hover:bg-[#087A4B] text-white flex items-center justify-center transition-colors shadow-2xs"
+            >
+              <Mail className="w-3.5 h-3.5" />
+            </a>
+            <Link
+              href="/contact"
+              onClick={handleScroll}
+              aria-label="Visit Office Location"
+              title="Registered Office"
+              className="w-8 h-8 rounded-full bg-[#063D2E] hover:bg-[#087A4B] text-white flex items-center justify-center transition-colors shadow-2xs"
+            >
+              <MapPin className="w-3.5 h-3.5" />
+            </Link>
+            <Link
+              href="/contact"
+              onClick={handleScroll}
+              aria-label="Volunteer Portal"
+              title="Join as Volunteer"
+              className="w-8 h-8 rounded-full bg-[#063D2E] hover:bg-[#087A4B] text-white flex items-center justify-center transition-colors shadow-2xs"
+            >
+              <Users className="w-3.5 h-3.5" />
+            </Link>
           </div>
+        </div>
+      </div>
+
+      {/* Bottom Dark Green Copyright Bar */}
+      <div className="bg-[#063D2E] text-white/85">
+        <div className="max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+          <p>© 2002–2026 Netaji Subhash Chandra Bose Seva Samity. All Rights Reserved.</p>
+          <p className="text-[#E4F3E9]/85 font-medium tracking-wide">
+            Service • Compassion • Community
+          </p>
         </div>
       </div>
     </footer>
