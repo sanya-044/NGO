@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { PageTab } from '../types';
@@ -11,19 +11,27 @@ interface NavbarProps {
   setActiveTab?: (tab: PageTab) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({
-  activeTab: propActiveTab,
-  setActiveTab: propSetActiveTab,
-}) => {
+export const Navbar: React.FC<NavbarProps> = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
 
   const navLinks = [
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Campaigns', href: '/campaigns' },
+    { label: 'Article', href: '/article' },
     { label: 'Contact', href: '/contact' },
   ];
+
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 10);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const getIsActive = (href: string) => {
     if (href === '/') {
@@ -40,26 +48,37 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-[#f7f9ff] border-b border-[#e0e3e8] shadow-xs transition-colors duration-200">
-      <div className="max-w-[1200px] mx-auto flex justify-between items-center px-4 md:px-10 h-20">
+    <header
+      className={`fixed top-0 w-full z-50 transition-all duration-300 border-b ${
+        scrolled
+          ? 'bg-white/92 backdrop-blur-md border-[#DFE9E1] shadow-[0_6px_24px_-8px_rgba(6,61,46,0.12)]'
+          : 'bg-[#F8FAF8]/85 backdrop-blur-md border-[#DFE9E1]/80'
+      }`}
+    >
+      <nav
+        aria-label="Primary Navigation"
+        className="max-w-[1260px] mx-auto flex justify-between items-center px-4 sm:px-8 lg:px-10 h-[72px]"
+      >
         {/* Brand Logo */}
         <Link
           href="/"
           onClick={handleNavClick}
-          className="font-bold text-lg md:text-xl text-[#012d1d] flex items-center gap-3 tracking-tight hover:opacity-90 transition-opacity text-left cursor-pointer group"
+          className="font-display font-bold text-[15px] sm:text-base md:text-[17px] text-[#102D23] flex items-center gap-3 tracking-tight hover:opacity-90 transition-opacity text-left cursor-pointer group shrink-0"
         >
-          <div className="w-12 h-12 rounded-full overflow-hidden bg-white shadow-xs border border-[#e0e3e8] flex items-center justify-center shrink-0 p-0.5 group-hover:scale-105 transition-transform">
+          <div className="w-10 h-10 rounded-full overflow-hidden bg-white shadow-xs border border-[#DFE9E1] flex items-center justify-center shrink-0 p-0.5 group-hover:scale-105 transition-transform duration-200">
             <img
               src="/images/netaji-logo.png"
               alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
               className="w-full h-full object-contain"
             />
           </div>
-          <span className="leading-tight">Netaji Subhash Chandra Bose Seva Samity</span>
+          <span className="leading-tight line-clamp-2 max-w-[190px] sm:max-w-[270px] lg:max-w-none">
+            Netaji Subhash Chandra Bose Seva Samity
+          </span>
         </Link>
 
         {/* Desktop Navigation Links */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-7 lg:gap-8">
           {navLinks.map((link) => {
             const isActive = getIsActive(link.href);
             return (
@@ -67,45 +86,56 @@ export const Navbar: React.FC<NavbarProps> = ({
                 key={link.href}
                 href={link.href}
                 onClick={handleNavClick}
-                className={`font-semibold text-sm transition-all duration-200 py-1 cursor-pointer ${
+                className={`relative font-medium text-sm transition-colors duration-200 py-2 cursor-pointer ${
                   isActive
-                    ? 'text-[#012d1d] font-bold border-b-2 border-[#012d1d]'
-                    : 'text-[#414844] hover:text-[#012d1d]'
+                    ? 'text-[#063D2E] font-bold'
+                    : 'text-[#68736D] hover:text-[#063D2E]'
                 }`}
               >
                 {link.label}
+                <span
+                  className={`absolute left-0 right-0 bottom-0 h-[2.5px] rounded-full bg-[#063D2E] transition-all duration-200 ${
+                    isActive ? 'opacity-100 scale-x-100' : 'opacity-0 scale-x-50'
+                  }`}
+                />
               </Link>
             );
           })}
         </div>
 
         {/* Desktop Get Involved CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden md:flex items-center">
           <Link
             href="/contact"
             onClick={handleNavClick}
-            className="bg-[#012d1d] text-white hover:bg-[#1b4332] font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors min-h-[44px] flex items-center gap-2 shadow-xs cursor-pointer active:scale-95"
+            className="group bg-[#063D2E] text-white hover:bg-[#087A4B] font-semibold text-sm px-5 py-2.5 rounded-full transition-all duration-200 flex items-center gap-2 shadow-[0_6px_18px_-4px_rgba(6,61,46,0.35)] cursor-pointer active:scale-95"
           >
             <span>Get Involved</span>
-            <ArrowRight className="w-4 h-4 text-[#a1f4c8]" />
+            <ArrowRight className="w-4 h-4 text-[#E4F3E9] transition-transform duration-200 group-hover:translate-x-0.5" />
           </Link>
         </div>
 
         {/* Mobile Hamburger Toggle */}
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center md:hidden">
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-[#012d1d] hover:bg-[#ebeef3] rounded-lg transition-colors cursor-pointer"
+            className="p-2 text-[#063D2E] hover:bg-[#E4F3E9] rounded-xl transition-colors cursor-pointer"
             aria-label="Toggle Navigation Menu"
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
-      </div>
+      </nav>
 
       {/* Mobile Menu Dropdown */}
-      {mobileMenuOpen && (
-        <div className="md:hidden bg-[#f7f9ff] border-b border-[#e0e3e8] px-6 py-4 flex flex-col gap-3 shadow-lg animate-in slide-in-from-top-2">
+      <div
+        className={`md:hidden overflow-hidden transition-all duration-300 ease-out bg-white/95 backdrop-blur-md border-b border-[#DFE9E1] ${
+          mobileMenuOpen ? 'max-h-[420px] opacity-100' : 'max-h-0 opacity-0 border-b-0'
+        }`}
+      >
+        <div className="px-5 py-4 flex flex-col gap-1.5">
           {navLinks.map((link) => {
             const isActive = getIsActive(link.href);
             return (
@@ -113,18 +143,26 @@ export const Navbar: React.FC<NavbarProps> = ({
                 key={link.href}
                 href={link.href}
                 onClick={handleNavClick}
-                className={`text-left py-2 px-3 rounded-lg text-base font-semibold transition-colors ${
+                className={`text-left py-2.5 px-4 rounded-xl text-sm font-semibold transition-colors ${
                   isActive
-                    ? 'bg-[#1b4332] text-white'
-                    : 'text-[#181c20] hover:bg-[#ebeef3]'
+                    ? 'bg-[#E4F3E9] text-[#063D2E] font-bold'
+                    : 'text-[#102D23] hover:bg-[#F1F8F3]'
                 }`}
               >
                 {link.label}
               </Link>
             );
           })}
+          <Link
+            href="/contact"
+            onClick={handleNavClick}
+            className="mt-2 bg-[#063D2E] text-white hover:bg-[#087A4B] font-semibold text-sm py-3 px-4 rounded-full transition-colors flex items-center justify-center gap-2 shadow-sm"
+          >
+            <span>Get Involved</span>
+            <ArrowRight className="w-4 h-4 text-[#E4F3E9]" />
+          </Link>
         </div>
-      )}
-    </nav>
+      </div>
+    </header>
   );
 };

@@ -1,9 +1,23 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { Navbar } from '@/src/components/Navbar';
 import { Footer } from '@/src/components/Footer';
 import { ModalProvider } from '@/src/context/ModalContext';
+
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  display: 'swap',
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-jakarta',
+  weight: ['500', '600', '700', '800'],
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: 'Netaji Subhash Chandra Bose Seva Samity | Grassroots Social Welfare',
@@ -38,11 +52,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className="min-h-screen bg-[#f7f9ff] flex flex-col font-sans antialiased text-[#181c20]">
+    <html lang="en" className={`${inter.variable} ${plusJakartaSans.variable}`}>
+      <body className="min-h-screen bg-[#F8FAF8] flex flex-col font-sans antialiased text-[#102D23] selection:bg-[#E4F3E9] selection:text-[#063D2E]">
         <ModalProvider>
           <Navbar />
-          <main className="flex-grow pt-20">
+          <main className="flex-grow pt-[72px]">
             {children}
           </main>
           <Footer />
