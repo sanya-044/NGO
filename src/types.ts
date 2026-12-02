@@ -1,4 +1,4 @@
-export type PageTab = 'home' | 'about' | 'campaigns' | 'article' | 'contact';
+export type PageTab = 'home' | 'about' | 'campaigns' | 'works' | 'article' | 'contact';
 
 export type CampaignStatus = 'Ongoing' | 'Upcoming' | 'Completed';
 

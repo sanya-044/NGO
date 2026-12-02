@@ -37,9 +37,9 @@ export const Footer: React.FC<FooterProps> = () => {
         {/* Brand Column */}
         <div className="lg:col-span-4 space-y-3.5">
           <div className="flex items-center gap-3 font-display font-bold text-base text-[#063D2E]">
-            <div className="w-11 h-11 rounded-full overflow-hidden bg-white shadow-xs border border-[#DFE9E1] shrink-0 p-0.5 flex items-center justify-center">
+            <div className="w-12 h-12 shrink-0 flex items-center justify-center">
               <img
-                src="/images/netaji-logo.png"
+                src="/images/netaji-logo-full.png"
                 alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
                 className="w-full h-full object-contain"
               />
@@ -72,6 +72,11 @@ export const Footer: React.FC<FooterProps> = () => {
             <li>
               <Link href="/campaigns" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
                 Campaigns
+              </Link>
+            </li>
+            <li>
+              <Link href="/works" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
+                Our Works
               </Link>
             </li>
             <li>

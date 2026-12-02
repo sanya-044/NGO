@@ -5,9 +5,9 @@ export default function NotFound() {
   return (
     <div className="min-h-[70vh] flex items-center justify-center px-4 bg-[#F8FAF8]">
       <div className="text-center max-w-md bg-white border border-[#DFE9E1] rounded-[24px] p-8 shadow-sm space-y-4">
-        <div className="w-16 h-16 rounded-full overflow-hidden bg-white shadow-xs border border-[#DFE9E1] flex items-center justify-center mx-auto p-1">
+        <div className="w-16 h-16 flex items-center justify-center mx-auto">
           <img
-            src="/images/netaji-logo.png"
+            src="/images/netaji-logo-full.png"
             alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
             className="w-full h-full object-contain"
           />

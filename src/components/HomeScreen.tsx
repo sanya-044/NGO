@@ -376,7 +376,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               className="hidden lg:block pointer-events-none select-none absolute -right-10 -bottom-10 w-64 h-64 opacity-[0.06] grayscale"
             >
               <img
-                src="/images/netaji-logo.png"
+                src="/images/netaji-logo-full.png"
                 alt=""
                 className="w-full h-full object-contain"
               />

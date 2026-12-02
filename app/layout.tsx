@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Netaji Subhash Chandra Bose Seva Samity' }],
   icons: {
-    icon: '/images/netaji-logo.png',
-    shortcut: '/images/netaji-logo.png',
-    apple: '/images/netaji-logo.png',
+    icon: '/images/netaji-logo-full.png',
+    shortcut: '/images/netaji-logo-full.png',
+    apple: '/images/netaji-logo-full.png',
   },
   openGraph: {
     title: 'Netaji Subhash Chandra Bose Seva Samity | Grassroots Social Welfare',
