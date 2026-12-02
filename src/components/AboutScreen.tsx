@@ -265,7 +265,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
               aria-hidden="true"
               className="hidden lg:block pointer-events-none select-none absolute -right-12 -bottom-12 w-72 h-72 opacity-[0.06] grayscale"
             >
-              <img src="/images/netaji-logo.png" alt="" className="w-full h-full object-contain" />
+              <img src="/images/netaji-logo-full.png" alt="" className="w-full h-full object-contain" />
             </div>
 
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">

@@ -287,9 +287,9 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
 
                     {/* Floating white impact card with circular Samity logo */}
                     <div className="absolute bottom-3.5 left-3.5 sm:bottom-5 sm:left-5 bg-white/95 backdrop-blur-md border border-[#DFE9E1] rounded-2xl px-3.5 py-2.5 shadow-lg flex items-center gap-3 max-w-[90%] sm:max-w-xs">
-                      <div className="w-9 h-9 rounded-full overflow-hidden bg-white border border-[#DFE9E1] p-0.5 shrink-0">
+                      <div className="w-10 h-10 shrink-0 flex items-center justify-center">
                         <img
-                          src="/images/netaji-logo.png"
+                          src="/images/netaji-logo-full.png"
                           alt="Netaji Subhash Chandra Bose Seva Samity"
                           className="w-full h-full object-contain"
                         />

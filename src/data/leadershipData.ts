@@ -16,7 +16,7 @@ export const KEY_LEADERS: Leader[] = [
     name: 'Shri Rakeshwar Pandey',
     role: 'National Executive President',
     initials: 'RP',
-    imageUrl: '/images/rakeshwar-pandey-portrait.jpg',
+    imageUrl: '/images/rakeshwar-pandey-speech.jpg',
     imageAlt: 'Shri Rakeshwar Pandey — National Executive President, Netaji Subhash Chandra Bose Seva Samity',
     badges: ['National Executive President', 'President, INTUC Jharkhand', 'National Secretary, INTUC'],
     bio: 'Prominent Indian trade union leader serving as the President of the Jharkhand branch of the Indian National Trade Union Congress (INTUC) and National Secretary of INTUC. Appointed National Executive President of the Samity, he brings decades of organizational leadership to advance education, healthcare, employment, and public welfare.',
@@ -49,7 +49,7 @@ export const GOVERNING_BODY_MEMBERS: Leader[] = [
     name: 'Anand Bihari Dubey',
     role: 'National Vice President',
     initials: 'ABD',
-    imageUrl: '/images/anand-bihari-dubey-square.jpg',
+    imageUrl: '/images/anand-bihari-dubey-felicitation.jpg',
     imageAlt: 'Shri Anand Bihari Dubey - National Vice President, Netaji Subhash Chandra Bose Seva Samity',
     badges: [
       'Former Soldier, Indian Army',
