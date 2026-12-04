@@ -721,53 +721,6 @@ export const ArticleScreen: React.FC = () => {
           </aside>
         </div>
       </section>
-
-      {/* 4. COMPACT DARK-GREEN FINAL CTA BANNER */}
-      <section className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 pb-14">
-        <Reveal>
-          <div className="bg-[#063D2E] border border-[#063D2E] rounded-[24px] overflow-hidden shadow-[0_22px_54px_-18px_rgba(6,61,46,0.38)]">
-            <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-7 p-7 sm:p-9 lg:px-11 lg:py-9 flex flex-col justify-center space-y-3 bg-gradient-to-br from-[#063D2E] via-[#074d3a] to-[#063D2E]">
-                <div className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-wider text-[#E4F3E9]/90">
-                  <span>Be A Part Of Our Mission</span>
-                  <span className="w-8 h-[1.5px] bg-[#1B9B65]" />
-                </div>
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
-                  Together We Learn, Together We Grow
-                </h2>
-                <p className="text-sm text-white/80 leading-relaxed max-w-xl">
-                  Be informed. Be inspired. Be a part of our journey.
-                </p>
-                <div className="flex flex-wrap items-center gap-3 pt-2">
-                  <Link
-                    href="/contact"
-                    className="group bg-white text-[#063D2E] hover:bg-[#E4F3E9] font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition-all inline-flex items-center gap-2 shadow-lg"
-                  >
-                    <span>Join Our Mission</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                  <Link
-                    href="/about"
-                    className="group border border-white/35 text-white hover:bg-white/10 font-semibold text-xs sm:text-sm px-6 py-3 rounded-full transition-all inline-flex items-center gap-2"
-                  >
-                    <span>Explore More</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 relative min-h-[200px] lg:min-h-[220px] overflow-hidden bg-[#063D2E] group">
-                <img
-                  src="/images/urban-forestry.jpg"
-                  alt="Netaji Subhash Chandra Bose Seva Samity youth planting saplings"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#063D2E] via-[#063D2E]/40 to-transparent pointer-events-none" />
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </section>
     </div>
   );
 };

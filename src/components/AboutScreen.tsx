@@ -288,7 +288,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                     Established in <strong className="text-[#102D23]">2002</strong> by Founder <strong className="text-[#102D23]">Shri Gautam De</strong>, Netaji Subhash Chandra Bose Seva Samity was formally inaugurated by distinguished community leaders <strong className="text-[#102D23]">Anand Bihari Dubey</strong> (now National Vice President), <strong className="text-[#102D23]">Rakeshwar Pandey</strong> (National Executive President &amp; National Secretary, INTUC), and <strong className="text-[#102D23]">Shri Babar Khan</strong>.
                   </p>
                   <p>
-                    For more than two decades, the Samity has remained at the forefront of direct public welfare: organizing extensive winter blanket donation drives, regular blood donation camps, fruit and nutrition distribution at Tata Main Hospital (TMH), financial assistance for marriages of daughters from impoverished families, and comprehensive community disaster relief.
+                    For more than two decades, the Samity has remained at the forefront of direct public welfare: organizing extensive winter blanket donation drives, regular blood donation camps, fruit and nutrition distribution at Tata Main Hospital (TMH) and Meherbai Tata Memorial Hospital (MTMH), financial assistance for marriages of daughters from impoverished families, and comprehensive community disaster relief.
                   </p>
                 </div>
 
@@ -637,61 +637,6 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                     className="w-full h-auto object-contain"
                   />
                 </div>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </section>
-
-      {/* 8. FINAL CTA SECTION */}
-      <section className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 pt-8 pb-16">
-        <Reveal>
-          <div className="bg-[#063D2E] border border-[#063D2E] rounded-[30px] overflow-hidden shadow-[0_24px_60px_-20px_rgba(6,61,46,0.38)]">
-            <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              {/* Left Dark Green Content Panel */}
-              <div className="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-center space-y-5 relative z-10 bg-gradient-to-br from-[#063D2E] via-[#074d3a] to-[#063D2E]">
-                <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-[#E4F3E9]/90">
-                  <span>Together For A Better Tomorrow</span>
-                  <span className="w-8 h-[1.5px] bg-[#1B9B65]" />
-                </div>
-
-                <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
-                  Building Foundations for the Future
-                </h2>
-
-                <p className="text-sm sm:text-base text-white/80 leading-relaxed max-w-xl">
-                  Driven by collective community responsibility, mutual trust, and the enduring spirit of selfless service across generations.
-                </p>
-
-                <div className="flex flex-wrap items-center gap-3.5 pt-2">
-                  <button
-                    type="button"
-                    onClick={() => handleNavigate('/campaigns')}
-                    className="group bg-white text-[#063D2E] hover:bg-[#E4F3E9] font-bold text-sm px-6 py-3.5 rounded-full transition-all cursor-pointer shadow-lg inline-flex items-center gap-2 active:scale-95"
-                  >
-                    <span>View Our Projects</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => handleNavigate('/contact')}
-                    className="group border border-white/35 text-white hover:bg-white/10 font-semibold text-sm px-6 py-3.5 rounded-full transition-all cursor-pointer inline-flex items-center gap-2"
-                  >
-                    <span>Join the Mission</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </button>
-                </div>
-              </div>
-
-              {/* Right Community Service Photograph */}
-              <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-[340px] overflow-hidden bg-[#063D2E] group">
-                <img
-                  src="/images/disability-community-aid.jpg"
-                  alt="Shri Gautam De and Samity volunteers providing doorstep relief in Jamshedpur"
-                  className="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#063D2E] via-[#063D2E]/35 to-transparent pointer-events-none" />
               </div>
             </div>
           </div>
