@@ -97,7 +97,7 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-vivekananda-jayanti-2015.jpg',
     imageAlt: 'Udit Vani newspaper clipping dated 13 January 2015 covering Swami Vivekananda Jayanti celebration led by Gautam Dey',
     summary:
-      'On the 152nd birth anniversary of Swami Vivekananda, Netaji Subhash Chandra Bose Seva Samiti President Gautam Dey garlanded Swamiji’s portrait at Tinplate Kali Puja Maidan, distributed cake and chocolates to children, and inspired youth to walk on Swami Vivekananda’s path.',
+      'On the 152nd birth anniversary of Swami Vivekananda, Netaji Subhash Chandra Bose Welfare Foundation President Gautam Dey garlanded Swamiji’s portrait at Tinplate Kali Puja Maidan, distributed cake and chocolates to children, and inspired youth to walk on Swami Vivekananda’s path.',
     details: [
       'Celebrated the 152nd Swami Vivekananda Jayanti with children at Tinplate Kali Puja Maidan.',
       'Samiti President Gautam Dey garlanded Swami Vivekananda’s portrait and addressed young attendees on values and service.',
@@ -165,7 +165,7 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-nirmal-hriday-fruit-distribution.jpg',
     imageAlt: 'Samiti members distributing fruits to children and destitute residents at Nirmal Hriday Mother Teresa Home on Netaji Jayanti',
     summary:
-      'On the occasion of Netaji Jayanti, members of Netaji Subhash Chandra Bose Seva Samiti visited Nirmal Hriday (Missionaries of Charity Mother Teresa Home) in Jamshedpur to distribute fresh fruits among children and destitute residents.',
+      'On the occasion of Netaji Jayanti, members of Netaji Subhash Chandra Bose Welfare Foundation visited Nirmal Hriday (Missionaries of Charity Mother Teresa Home) in Jamshedpur to distribute fresh fruits among children and destitute residents.',
     details: [
       'Distributed fresh fruit packets to children and elderly destitute residents at Nirmal Hriday.',
       'Dedicated the outreach to Netaji’s ideals of Service, Sacrifice, and Humanity (सेवा, त्याग और मानवता).',
@@ -283,7 +283,7 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-legacy-of-service-archives.jpg',
     imageAlt: 'Archival collage showing community meal service, Swachh Bharat cleanliness drive, blood donation camp, blanket distribution, and children meal support',
     summary:
-      'A multi-decade archival record of Netaji Subhash Chandra Bose Seva Samity’s core humanitarian drives—spanning community meal service, Swachh Bharat cleanliness campaigns, voluntary blood donation camps, winter blanket distribution, and nutrition support for school children.',
+      'A multi-decade archival record of Netaji Subhash Chandra Bose Welfare Foundation’s core humanitarian drives—spanning community meal service, Swachh Bharat cleanliness campaigns, voluntary blood donation camps, winter blanket distribution, and nutrition support for school children.',
     details: [
       'Community meal distribution (सेवा • समर्पण • संस्कार) and mid-day nutrition support for underprivileged children.',
       'Swachh Bharat Swasth Bharat neighborhood cleanliness and public hygiene drives.',
@@ -394,7 +394,7 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-national-president-felicitation.jpg',
     imageAlt: 'Leadership felicitation poster honoring Shri Supriyo Bhattacharya as National President with Shri Goutam De and Nantu Sarkar',
     summary:
-      'Netaji Subhash Chandra Bose Seva Samity Parivar extended heartfelt respects and best wishes to Shri Supriyo Bhattacharya upon his leadership as National President, reaffirming dedication to Netaji’s vision of social service.',
+      'Netaji Subhash Chandra Bose Welfare Foundation Parivar extended heartfelt respects and best wishes to Shri Supriyo Bhattacharya upon his leadership as National President, reaffirming dedication to Netaji’s vision of social service.',
     details: [
       'Honored Shri Supriyo Bhattacharya (Central President & Spokesperson, JMM, and National President of the Samity).',
       'Joined by Founder Shri Goutam De and National Secretary Nantu Sarkar in pledging continued service for society and the nation.',
@@ -428,9 +428,9 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     location: 'Jamshedpur, Jharkhand',
     category: 'Youth & Cultural Outreach',
     imageUrl: '/images/works/work-diwali-community-greeting.jpg',
-    imageAlt: 'Happy Diwali poster from Netaji Subhash Chandra Bose Seva Samiti featuring Shri Anand Bihari Dubey, Shri Goutam De, and Shri Supriyo Bhattacharya',
+    imageAlt: 'Happy Diwali poster from Netaji Subhash Chandra Bose Welfare Foundation featuring Shri Anand Bihari Dubey, Shri Goutam De, and Shri Supriyo Bhattacharya',
     summary:
-      'Festival of Lights greetings from Netaji Subhash Chandra Bose Seva Samity leadership—wishing happiness, prosperity, and peace to families across Jamshedpur and East Singhbhum.',
+      'Festival of Lights greetings from Netaji Subhash Chandra Bose Welfare Foundation leadership—wishing happiness, prosperity, and peace to families across Jamshedpur and East Singhbhum.',
     details: [
       'Shared warm Diwali wishes from Shri Anand Bihari Dubey, Shri Goutam De, and Shri Supriyo Bhattacharya.',
       'Reinforced the Samity’s message of social harmony, community solidarity, and collective welfare.',
@@ -448,9 +448,9 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-rakeshwar-pandey-felicitation.jpg',
     imageAlt: 'Congratulatory poster for Shri Rakeshwar Pandey appointed as National Working President alongside Founder Gautam Dey',
     summary:
-      'Netaji Subhas Chandra Bose Seva Samiti Jamshedpur congratulated Shri Rakeshwar Pandey on his appointment as National Working President, celebrating his decades of trade union and public service leadership.',
+      'Netaji Subhash Chandra Bose Welfare Foundation Jamshedpur congratulated Shri Rakeshwar Pandey on his appointment as National Working President, celebrating his decades of trade union and public service leadership.',
     details: [
-      'Honored Shri Rakeshwar Pandey as National Working President of Netaji Subhas Chandra Bose Seva Samiti.',
+      'Honored Shri Rakeshwar Pandey as National Working President of Netaji Subhash Chandra Bose Welfare Foundation.',
       'Reaffirmed the Samity’s four core values: Social Welfare, Youth Empowerment, Community Development, and People First.',
     ],
     keyPeople: ['Shri Rakeshwar Pandey (National Working President)', 'Shri Gautam Dey (Founder)'],
@@ -491,9 +491,9 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     location: 'Jamshedpur, Jharkhand',
     category: 'Heritage & Civic Tribute',
     imageUrl: '/images/works/work-economic-wires-insights.jpg',
-    imageAlt: 'The Economic Wires editorial spotlight card on Netaji Subhash Chandra Bose Seva Samiti led by Founder-President Gautam De',
+    imageAlt: 'The Economic Wires editorial spotlight card on Netaji Subhash Chandra Bose Welfare Foundation led by Founder-President Gautam De',
     summary:
-      'An editorial spotlight by The Economic Wires detailing how Netaji Subhas Chandra Bose Seva Samiti—led by Founder-President Gautam De—advances educational assistance, food distribution, and volunteer-driven community change.',
+      'An editorial spotlight by The Economic Wires detailing how Netaji Subhash Chandra Bose Welfare Foundation—led by Founder-President Gautam De—advances educational assistance, food distribution, and volunteer-driven community change.',
     details: [
       'Highlighted the Samity’s commitment to compassion, equality, discipline, and collective responsibility inspired by Netaji’s ideals.',
       'Recognized ongoing work in educational assistance, food distribution, and building a stronger platform for community engagement.',
@@ -511,7 +511,7 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     imageUrl: '/images/works/work-babar-khan-vice-president.jpg',
     imageAlt: 'Felicitation poster for Shri Babar Khan appointed as National Vice President with Shri Supriyo Bhattacharya and Shri Gautam Dey',
     summary:
-      'Netaji Subhash Chandra Bose Seva Samiti Jamshedpur welcomed and congratulated Shri Babar Khan on being appointed National Vice President, joined by National President Shri Supriyo Bhattacharya and Founder Shri Gautam Dey.',
+      'Netaji Subhash Chandra Bose Welfare Foundation Jamshedpur welcomed and congratulated Shri Babar Khan on being appointed National Vice President, joined by National President Shri Supriyo Bhattacharya and Founder Shri Gautam Dey.',
     details: [
       'Honored Shri Babar Khan (Social Worker & AIMIM MLA Candidate from Jamshedpur West) on his appointment as National Vice President.',
       'Reaffirmed the Samity’s commitment to Service, Solidarity, Social Progress, and Humanitarian Initiatives.',
@@ -527,9 +527,9 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
     location: 'Jamshedpur, Jharkhand',
     category: 'Heritage & Civic Tribute',
     imageUrl: '/images/works/work-economic-wires-editorial-card.jpg',
-    imageAlt: 'The Economic Wires article card detailing Gautam Dey leading Netaji Subhash Chandra Bose Seva Samiti towards stronger service and nation-building initiatives',
+    imageAlt: 'The Economic Wires article card detailing Gautam Dey leading Netaji Subhash Chandra Bose Welfare Foundation towards stronger service and nation-building initiatives',
     summary:
-      'A full editorial report in The Economic Wires profiling how Netaji Subhash Chandra Bose Seva Samiti, Jamshedpur constituted a central committee under Gautam Dey to transition from occasional events to sustained year-round community service.',
+      'A full editorial report in The Economic Wires profiling how Netaji Subhash Chandra Bose Welfare Foundation, Jamshedpur constituted a central committee under Gautam Dey to transition from occasional events to sustained year-round community service.',
     details: [
       'Formed a central committee to improve coordination and build a stronger platform for continuous civic participation.',
       'Focuses on social awareness, community assistance, youth engagement, discipline, and initiatives rooted in national values.',

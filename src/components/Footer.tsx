@@ -40,12 +40,12 @@ export const Footer: React.FC<FooterProps> = () => {
             <div className="w-12 h-12 shrink-0 flex items-center justify-center">
               <img
                 src="/images/netaji-logo-full.png"
-                alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
+                alt="Netaji Subhash Chandra Bose Welfare Foundation Official Logo"
                 className="w-full h-full object-contain"
               />
             </div>
             <span className="leading-snug max-w-[230px]">
-              Netaji Subhash Chandra Bose Seva Samity
+              Netaji Subhash Chandra Bose Welfare Foundation
             </span>
           </div>
           <p className="text-sm text-[#68736D] leading-relaxed max-w-xs">
@@ -179,7 +179,7 @@ export const Footer: React.FC<FooterProps> = () => {
       {/* Bottom Dark Green Copyright Bar */}
       <div className="bg-[#063D2E] text-white/85">
         <div className="max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
-          <p>© 2002–2026 Netaji Subhash Chandra Bose Seva Samity. All Rights Reserved.</p>
+          <p>© 2002–2026 Netaji Subhash Chandra Bose Welfare Foundation. All Rights Reserved.</p>
           <p className="text-[#E4F3E9]/85 font-medium tracking-wide">
             Service • Compassion • Community
           </p>

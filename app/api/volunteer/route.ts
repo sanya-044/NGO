@@ -29,7 +29,7 @@ export async function POST(request: NextRequest) {
     if (botcheck || website_hp) {
       // Silently accept without action to thwart bot heuristics
       return NextResponse.json(
-        { message: 'Volunteer application submitted successfully! Welcome to Netaji Subhash Chandra Bose Seva Samity.' },
+        { message: 'Volunteer application submitted successfully! Welcome to Netaji Subhash Chandra Bose Welfare Foundation.' },
         { status: 200 }
       );
     }
@@ -115,7 +115,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json(
       {
-        message: 'Volunteer application submitted successfully! Welcome to Netaji Subhash Chandra Bose Seva Samity.',
+        message: 'Volunteer application submitted successfully! Welcome to Netaji Subhash Chandra Bose Welfare Foundation.',
       },
       { status: 201 }
     );

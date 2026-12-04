@@ -14,7 +14,7 @@ function getRecipientEmail(): string {
 }
 
 function getSenderEmail(): string {
-  return process.env.RESEND_FROM || 'Netaji Seva Samity <onboarding@resend.dev>';
+  return process.env.RESEND_FROM || 'Netaji Welfare Foundation <onboarding@resend.dev>';
 }
 
 export function escapeHtml(unsafe: string): string {
@@ -86,7 +86,7 @@ export async function sendContactEmail(data: ContactMessage): Promise<{ success:
 <body>
   <div class="container">
     <div class="header">
-      <h1>Netaji Subhash Chandra Bose Seva Samity</h1>
+      <h1>Netaji Subhash Chandra Bose Welfare Foundation</h1>
       <p>Official Website Portal Notification</p>
     </div>
     <div class="content">
@@ -116,7 +116,7 @@ export async function sendContactEmail(data: ContactMessage): Promise<{ success:
       </div>
     </div>
     <div class="footer">
-      <strong>Netaji Subhash Chandra Bose Seva Samity</strong><br>
+      <strong>Netaji Subhash Chandra Bose Welfare Foundation</strong><br>
       Simul Road, Tinplate, Post: Golmuri, Jamshedpur, East Singhbhum, Jharkhand – 831001<br>
       Helpline: +91 7667936652 | Email: ${toEmail}
     </div>
@@ -203,7 +203,7 @@ export async function sendVolunteerEmail(data: VolunteerApplication): Promise<{ 
 <body>
   <div class="container">
     <div class="header">
-      <h1>Netaji Subhash Chandra Bose Seva Samity</h1>
+      <h1>Netaji Subhash Chandra Bose Welfare Foundation</h1>
       <p>Volunteer Registration Portal</p>
     </div>
     <div class="content">
@@ -242,7 +242,7 @@ export async function sendVolunteerEmail(data: VolunteerApplication): Promise<{ 
       </div>` : ''}
     </div>
     <div class="footer">
-      <strong>Netaji Subhash Chandra Bose Seva Samity</strong><br>
+      <strong>Netaji Subhash Chandra Bose Welfare Foundation</strong><br>
       Simul Road, Tinplate, Post: Golmuri, Jamshedpur, East Singhbhum, Jharkhand – 831001<br>
       Helpline: +91 7667936652 | Email: ${toEmail}
     </div>

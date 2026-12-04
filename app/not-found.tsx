@@ -8,7 +8,7 @@ export default function NotFound() {
         <div className="w-16 h-16 flex items-center justify-center mx-auto">
           <img
             src="/images/netaji-logo-full.png"
-            alt="Netaji Subhash Chandra Bose Seva Samity Official Logo"
+            alt="Netaji Subhash Chandra Bose Welfare Foundation Official Logo"
             className="w-full h-full object-contain"
           />
         </div>

@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowLeft, BookOpen, Mail, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Netaji Subhash Chandra Bose Seva Samity',
-  description: 'Terms and conditions governing the use of the official website of Netaji Subhash Chandra Bose Seva Samity.',
+  title: 'Terms of Service | Netaji Subhash Chandra Bose Welfare Foundation',
+  description: 'Terms and conditions governing the use of the official website of Netaji Subhash Chandra Bose Welfare Foundation.',
 };
 
 export default function TermsPage() {
@@ -31,7 +31,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm text-[#68736D] mt-2">
-              Effective Date: September 2026 | Netaji Subhash Chandra Bose Seva Samity
+              Effective Date: September 2026 | Netaji Subhash Chandra Bose Welfare Foundation
             </p>
           </div>
 
@@ -41,7 +41,7 @@ export default function TermsPage() {
                 1. Acceptance of Terms
               </h2>
               <p>
-                By accessing and using this official website of Netaji Subhash Chandra Bose Seva Samity, you agree to comply with and be bound by these Terms of Service. If you do not agree, please refrain from using our digital platform.
+                By accessing and using this official website of Netaji Subhash Chandra Bose Welfare Foundation, you agree to comply with and be bound by these Terms of Service. If you do not agree, please refrain from using our digital platform.
               </p>
             </section>
 
@@ -68,7 +68,7 @@ export default function TermsPage() {
                 4. Intellectual Property &amp; Official Emblem
               </h2>
               <p>
-                The official emblem, logo, documentary photographs, and content published on this website belong to Netaji Subhash Chandra Bose Seva Samity and may not be reproduced for commercial or unauthorized political purposes without prior written consent.
+                The official emblem, logo, documentary photographs, and content published on this website belong to Netaji Subhash Chandra Bose Welfare Foundation and may not be reproduced for commercial or unauthorized political purposes without prior written consent.
               </p>
             </section>
 

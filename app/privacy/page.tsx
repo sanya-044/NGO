@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowLeft, ShieldCheck, Lock, Mail, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Netaji Subhash Chandra Bose Seva Samity',
-  description: 'Our commitment to protecting the privacy of community members, donors, and volunteers associated with Netaji Subhash Chandra Bose Seva Samity.',
+  title: 'Privacy Policy | Netaji Subhash Chandra Bose Welfare Foundation',
+  description: 'Our commitment to protecting the privacy of community members, donors, and volunteers associated with Netaji Subhash Chandra Bose Welfare Foundation.',
 };
 
 export default function PrivacyPage() {
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm text-[#68736D] mt-2">
-              Effective Date: September 2026 | Netaji Subhash Chandra Bose Seva Samity
+              Effective Date: September 2026 | Netaji Subhash Chandra Bose Welfare Foundation
             </p>
           </div>
 
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
                 <span>1. Our Commitment to Your Privacy</span>
               </h2>
               <p>
-                Netaji Subhash Chandra Bose Seva Samity (established in 2002 in Jamshedpur, Jharkhand) respects your personal privacy. We are committed to safeguarding all personal information shared by visitors, volunteers, and community partners through our official website.
+                Netaji Subhash Chandra Bose Welfare Foundation (established in 2002 in Jamshedpur, Jharkhand) respects your personal privacy. We are committed to safeguarding all personal information shared by visitors, volunteers, and community partners through our official website.
               </p>
             </section>
 

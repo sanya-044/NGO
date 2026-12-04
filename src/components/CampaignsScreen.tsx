@@ -118,7 +118,7 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                 <div className="w-full h-full flex flex-col items-center justify-center gap-2 p-4 text-center">
                   <img
                     src="/images/netaji-logo-full.png"
-                    alt="Netaji Subhash Chandra Bose Seva Samity"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation"
                     className="w-20 h-20 object-contain opacity-90 group-hover:scale-105 transition-transform duration-500"
                   />
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#063D2E]/80">
@@ -293,7 +293,7 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                   <div className="relative aspect-[16/10] rounded-[36px] sm:rounded-[48px] overflow-hidden border-2 border-white shadow-[0_24px_56px_-16px_rgba(6,61,46,0.22)] bg-[#E4F3E9] group">
                     <img
                       src="/images/about-community-homage.jpg"
-                      alt="Netaji Subhash Chandra Bose Seva Samity community outreach"
+                      alt="Netaji Subhash Chandra Bose Welfare Foundation community outreach"
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#063D2E]/35 via-transparent to-transparent" />
@@ -303,7 +303,7 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                       <div className="w-10 h-10 shrink-0 flex items-center justify-center">
                         <img
                           src="/images/netaji-logo-full.png"
-                          alt="Netaji Subhash Chandra Bose Seva Samity"
+                          alt="Netaji Subhash Chandra Bose Welfare Foundation"
                           className="w-full h-full object-contain"
                         />
                       </div>
@@ -456,7 +456,7 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                 <div className="w-full h-full flex flex-col items-center justify-center gap-2.5 p-6">
                   <img
                     src="/images/netaji-logo-full.png"
-                    alt="Netaji Subhash Chandra Bose Seva Samity"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation"
                     className="w-28 h-28 object-contain"
                   />
                 </div>
