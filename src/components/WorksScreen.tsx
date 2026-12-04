@@ -62,7 +62,7 @@ export const WorksScreen: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-[#68736D] leading-relaxed">
-              Verified newspaper clippings and field reports capturing Netaji Subhash Chandra Bose Seva Samity’s hospital relief drives, Netaji &amp; Swami Vivekananda Jayanti tributes, and community advocacy across Jamshedpur and Jharkhand.
+              Verified newspaper clippings and field reports capturing Netaji Subhash Chandra Bose Welfare Foundation’s hospital relief drives, Netaji &amp; Swami Vivekananda Jayanti tributes, and community advocacy across Jamshedpur and Jharkhand.
             </p>
           </div>
         </Reveal>

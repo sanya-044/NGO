@@ -174,7 +174,7 @@ export const ContactScreen: React.FC<ContactScreenProps> = ({
                 <div className="aspect-[16/10] rounded-[28px] overflow-hidden border border-[#DFE9E1] shadow-[0_24px_56px_-16px_rgba(6,61,46,0.2)] bg-[#E4F3E9] relative group">
                   <img
                     src="/images/disability-community-aid.jpg"
-                    alt="Netaji Subhash Chandra Bose Seva Samity volunteers engaging with families in Jamshedpur"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation volunteers engaging with families in Jamshedpur"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#063D2E]/45 via-transparent to-transparent" />
@@ -533,7 +533,7 @@ export const ContactScreen: React.FC<ContactScreenProps> = ({
                       Join Our Team
                     </h3>
                     <p className="text-sm text-[#68736D] mt-1 leading-relaxed">
-                      Become an active field or social welfare volunteer for Netaji Subhash Chandra Bose Seva Samity across Jamshedpur and East Singhbhum.
+                      Become an active field or social welfare volunteer for Netaji Subhash Chandra Bose Welfare Foundation across Jamshedpur and East Singhbhum.
                     </p>
                   </div>
                 </div>

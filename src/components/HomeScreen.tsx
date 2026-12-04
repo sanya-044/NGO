@@ -147,7 +147,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             <Reveal delay={70}>
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.05rem] font-extrabold text-[#102D23] leading-[1.08] tracking-tight">
-                Netaji Subhash Chandra Bose Seva Samity
+                Netaji Subhash Chandra Bose Welfare Foundation
               </h1>
             </Reveal>
 
@@ -193,7 +193,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 <div className="aspect-[16/11] rounded-[26px] overflow-hidden relative shadow-[0_24px_56px_-16px_rgba(6,61,46,0.2)] border border-[#DFE9E1] group bg-[#E4F3E9]">
                   <img
                     src="/images/hero-elderly-relief.jpg"
-                    alt="Netaji Subhash Chandra Bose Seva Samity leadership and volunteers distributing essential relief"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation leadership and volunteers distributing essential relief"
                     className="w-full h-full object-cover object-[center_32%] group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#063D2E]/45 via-transparent to-transparent" />
@@ -326,7 +326,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                       <div className="w-full h-full flex flex-col items-center justify-center gap-2 p-4 text-center">
                         <img
                           src="/images/netaji-logo-full.png"
-                          alt="Netaji Subhash Chandra Bose Seva Samity"
+                          alt="Netaji Subhash Chandra Bose Welfare Foundation"
                           className="w-20 h-20 object-contain opacity-90 group-hover:scale-105 transition-transform duration-500"
                         />
                         <span className="text-[11px] font-bold uppercase tracking-wider text-[#063D2E]/80">

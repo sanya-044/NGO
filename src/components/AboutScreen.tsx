@@ -116,7 +116,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
 
             <Reveal delay={130}>
               <p className="text-base sm:text-lg text-[#68736D] leading-relaxed max-w-xl">
-                Netaji Subhash Chandra Bose Seva Samity is dedicated to selfless community service, healthcare assistance, and empowering underprivileged families across Jamshedpur, East Singhbhum, and Jharkhand since 2002.
+                Netaji Subhash Chandra Bose Welfare Foundation is dedicated to selfless community service, healthcare assistance, and empowering underprivileged families across Jamshedpur, East Singhbhum, and Jharkhand since 2002.
               </p>
             </Reveal>
 
@@ -154,7 +154,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                 <div className="aspect-[16/11] rounded-[28px] overflow-hidden border border-[#DFE9E1] shadow-[0_24px_56px_-16px_rgba(6,61,46,0.2)] bg-[#E4F3E9] relative group">
                   <img
                     src="/images/about-community-homage.jpg"
-                    alt="Netaji Subhash Chandra Bose Seva Samity leaders and community members paying homage to Netaji"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation leaders and community members paying homage to Netaji"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#063D2E]/35 via-transparent to-transparent" />
@@ -192,7 +192,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
               <span className="w-6 h-[2px] rounded-full bg-[#1B9B65]" />
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#102D23] tracking-tight">
-              Pillars of the Seva Samity
+              Pillars of the Foundation
             </h2>
             <p className="text-sm sm:text-base text-[#68736D] leading-relaxed">
               Guided by dedicated leadership, we continue to serve with purpose, integrity, and compassion across Jharkhand.
@@ -285,7 +285,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
 
                 <div className="space-y-4 text-sm sm:text-[15px] text-[#68736D] leading-relaxed">
                   <p>
-                    Established in <strong className="text-[#102D23]">2002</strong> by Founder <strong className="text-[#102D23]">Shri Gautam De</strong>, Netaji Subhash Chandra Bose Seva Samity was formally inaugurated by distinguished community leaders <strong className="text-[#102D23]">Anand Bihari Dubey</strong> (now National Vice President), <strong className="text-[#102D23]">Rakeshwar Pandey</strong> (National Executive President &amp; National Secretary, INTUC), and <strong className="text-[#102D23]">Shri Babar Khan</strong>.
+                    Established in <strong className="text-[#102D23]">2002</strong> by Founder <strong className="text-[#102D23]">Shri Gautam De</strong>, Netaji Subhash Chandra Bose Welfare Foundation was formally inaugurated by distinguished community leaders <strong className="text-[#102D23]">Anand Bihari Dubey</strong> (now National Vice President), <strong className="text-[#102D23]">Rakeshwar Pandey</strong> (National Executive President &amp; National Secretary, INTUC), and <strong className="text-[#102D23]">Shri Babar Khan</strong>.
                   </p>
                   <p>
                     For more than two decades, the Samity has remained at the forefront of direct public welfare: organizing extensive winter blanket donation drives, regular blood donation camps, fruit and nutrition distribution at Tata Main Hospital (TMH) and Meherbai Tata Memorial Hospital (MTMH), financial assistance for marriages of daughters from impoverished families, and comprehensive community disaster relief.
@@ -566,7 +566,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
 
                 <div className="space-y-3 text-sm sm:text-[15px] text-[#68736D] leading-relaxed">
                   <p>
-                    Throughout more than two decades of public dedication, Netaji Subhash Chandra Bose Seva Samity’s leadership has consistently interfaced with prominent national and state representatives to advocate for grassroots social welfare, sports infrastructure, and aid for vulnerable families across Jharkhand.
+                    Throughout more than two decades of public dedication, Netaji Subhash Chandra Bose Welfare Foundation’s leadership has consistently interfaced with prominent national and state representatives to advocate for grassroots social welfare, sports infrastructure, and aid for vulnerable families across Jharkhand.
                   </p>
                   <p>
                     National Vice President <strong className="text-[#102D23]">Anand Bihari Dubey</strong>—a veteran soldier of the Indian Army, sports administrator, and district leader—embodies our commitment to bridging institutional governance with hands-on community service.
@@ -645,7 +645,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                 <div className="w-full max-w-[520px] rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-md bg-white">
                   <img
                     src="/images/about-youth-inspiration.jpg"
-                    alt="Netaji Subhash Chandra Bose Seva Samiti Jamshedpur — Youth Inspiration & Swami Vivekananda Jayanti community service poster"
+                    alt="Netaji Subhash Chandra Bose Welfare Foundation Jamshedpur — Youth Inspiration & Swami Vivekananda Jayanti community service poster"
                     className="w-full h-auto object-contain"
                   />
                 </div>

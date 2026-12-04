@@ -98,7 +98,7 @@ export const VolunteerModal: React.FC<VolunteerModalProps> = ({ isOpen, onClose 
                 Welcome aboard!
               </h3>
               <p className="text-sm text-[#68736D] leading-relaxed">
-                Thank you for applying to volunteer with Netaji Subhash Chandra Bose Seva Samity. Our coordinator will contact you shortly at{' '}
+                Thank you for applying to volunteer with Netaji Subhash Chandra Bose Welfare Foundation. Our coordinator will contact you shortly at{' '}
                 <span className="font-semibold text-[#063D2E]">{email}</span>.
               </p>
               <button
