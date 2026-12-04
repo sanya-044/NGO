@@ -112,7 +112,7 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = '/images/hero-elderly-relief.jpg';
                   }}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition-transform duration-500"
                 />
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center gap-2 p-4 text-center">

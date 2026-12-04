@@ -417,62 +417,73 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:grid-rows-[auto_repeat(2,minmax(0,1fr))] lg:grid-rows-2 gap-5 lg:gap-6 items-stretch">
-          {GOVERNING_BODY_MEMBERS.map((leader, idx) => (
-            <Reveal
-              key={leader.id}
-              delay={idx * 65}
-              className={`h-full ${idx === 0 ? 'md:col-span-2 lg:col-span-1 lg:row-span-2' : ''}`}
-            >
-              <article
-                className={`h-full bg-white border border-[#DFE9E1] rounded-[22px] p-5 sm:p-6 shadow-[0_10px_28px_-14px_rgba(6,61,46,0.08)] hover:border-[#087A4B]/50 hover:shadow-[0_16px_36px_-14px_rgba(6,61,46,0.14)] transition-all duration-300 flex flex-col gap-4 ${
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-[repeat(2,minmax(0,1fr))_auto] gap-5 lg:gap-6 items-stretch">
+          {GOVERNING_BODY_MEMBERS.map((leader, idx) => {
+            const isWideBottom =
+              GOVERNING_BODY_MEMBERS.length === 6 && idx === GOVERNING_BODY_MEMBERS.length - 1;
+            return (
+              <Reveal
+                key={leader.id}
+                delay={idx * 65}
+                className={`h-full ${
                   idx === 0
-                    ? 'border-t-4 border-t-[#087A4B] lg:p-7 lg:gap-5'
+                    ? 'md:col-span-2 lg:col-span-1 lg:row-span-2'
+                    : isWideBottom
+                    ? 'md:col-span-2 lg:col-span-3'
                     : ''
                 }`}
               >
-                {/* Unified Card Header (Avatar/Photo + Name + Designation) */}
-                <div className="flex items-center gap-4">
-                  {leader.imageUrl ? (
-                    <div className={`rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-xs shrink-0 bg-[#E4F3E9] ${idx === 0 ? 'w-[4.5rem] h-[4.5rem] lg:w-20 lg:h-20' : 'w-16 h-16'}`}>
-                      <img
-                        src={leader.imageUrl}
-                        alt={leader.imageAlt || leader.name}
-                        className="w-full h-full object-cover object-top"
-                      />
+                <article
+                  className={`h-full bg-white border border-[#DFE9E1] rounded-[22px] p-5 sm:p-6 shadow-[0_10px_28px_-14px_rgba(6,61,46,0.08)] hover:border-[#087A4B]/50 hover:shadow-[0_16px_36px_-14px_rgba(6,61,46,0.14)] transition-all duration-300 flex flex-col gap-4 ${
+                    idx === 0
+                      ? 'border-t-4 border-t-[#087A4B] lg:p-7 lg:gap-5'
+                      : isWideBottom
+                      ? 'border-l-4 border-l-[#087A4B] md:flex-row md:items-center md:gap-8 lg:px-8 lg:py-6'
+                      : ''
+                  }`}
+                >
+                  {/* Unified Card Header (Avatar/Photo + Name + Designation) */}
+                  <div className={`flex items-center gap-4 ${isWideBottom ? 'md:shrink-0 md:max-w-sm' : ''}`}>
+                    {leader.imageUrl ? (
+                      <div className={`rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-xs shrink-0 bg-[#E4F3E9] ${idx === 0 || isWideBottom ? 'w-[4.5rem] h-[4.5rem] lg:w-20 lg:h-20' : 'w-16 h-16'}`}>
+                        <img
+                          src={leader.imageUrl}
+                          alt={leader.imageAlt || leader.name}
+                          className="w-full h-full object-cover object-top"
+                        />
+                      </div>
+                    ) : (
+                      <div aria-hidden="true" className="w-16 h-16 rounded-2xl bg-[#E4F3E9] text-[#063D2E] flex items-center justify-center font-display font-extrabold text-xl shrink-0 border border-[#DFE9E1]">
+                        {leader.initials}
+                      </div>
+                    )}
+
+                    <div className="min-w-0">
+                      <h3 className={`font-display font-bold text-[#102D23] leading-snug ${idx === 0 || isWideBottom ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl'}`}>
+                        {leader.name}
+                      </h3>
+                      <p className="inline-block text-[11px] font-bold text-[#087A4B] bg-[#E4F3E9] px-2.5 py-0.5 rounded-full uppercase tracking-wider mt-1">
+                        {leader.role}
+                      </p>
                     </div>
-                  ) : (
-                    <div aria-hidden="true" className="w-16 h-16 rounded-2xl bg-[#E4F3E9] text-[#063D2E] flex items-center justify-center font-display font-extrabold text-xl shrink-0 border border-[#DFE9E1]">
-                      {leader.initials}
+                  </div>
+
+                  {leader.badges && leader.badges.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5">
+                      {leader.badges.map((badge, bIdx) => (
+                        <span
+                          key={bIdx}
+                          className="text-xs leading-snug font-medium px-2.5 py-1 rounded-full bg-[#F6FAF7] text-[#102D23] border border-[#DFE9E1]"
+                        >
+                          {badge}
+                        </span>
+                      ))}
                     </div>
                   )}
 
-                  <div className="min-w-0">
-                    <h3 className={`font-display font-bold text-[#102D23] leading-snug ${idx === 0 ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl'}`}>
-                      {leader.name}
-                    </h3>
-                    <p className="inline-block text-[11px] font-bold text-[#087A4B] bg-[#E4F3E9] px-2.5 py-0.5 rounded-full uppercase tracking-wider mt-1">
-                      {leader.role}
-                    </p>
-                  </div>
-                </div>
-
-                {leader.badges && leader.badges.length > 0 && (
-                  <div className="flex flex-wrap gap-1.5">
-                    {leader.badges.map((badge, bIdx) => (
-                      <span
-                        key={bIdx}
-                        className="text-xs leading-snug font-medium px-2.5 py-1 rounded-full bg-[#F6FAF7] text-[#102D23] border border-[#DFE9E1]"
-                      >
-                        {badge}
-                      </span>
-                    ))}
-                  </div>
-                )}
-
-                <p className={`text-sm sm:text-[15px] text-[#68736D] leading-relaxed ${idx === 0 ? 'lg:text-base' : ''}`}>
-                  {leader.bio}
-                </p>
+                  <p className={`text-sm sm:text-[15px] text-[#68736D] leading-relaxed ${idx === 0 ? 'lg:text-base' : isWideBottom ? 'md:border-l md:border-[#DFE9E1] md:pl-8' : ''}`}>
+                    {leader.bio}
+                  </p>
 
                 {leader.quote && (
                   <blockquote className="p-4 rounded-xl bg-[#F1F8F3] border border-[#DFE9E1] text-sm text-[#102D23] italic leading-relaxed">
@@ -525,7 +536,8 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                 )}
               </article>
             </Reveal>
-          ))}
+            );
+          })}
         </div>
       </section>
 
