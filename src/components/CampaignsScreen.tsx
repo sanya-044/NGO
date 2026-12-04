@@ -103,16 +103,29 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
         <article className="bg-white border border-[#DFE9E1] rounded-[22px] overflow-hidden flex flex-col h-full shadow-[0_12px_32px_-14px_rgba(6,61,46,0.1)] hover:shadow-[0_22px_48px_-14px_rgba(6,61,46,0.18)] hover:-translate-y-1 transition-all duration-300 group">
           {/* Landscape Image (~48% card height) with status pill only on top-right */}
           <div className="p-3 pb-0">
-            <div className="h-48 relative overflow-hidden rounded-2xl bg-[#E4F3E9]">
-              <img
-                src={campaign.imageUrl}
-                alt={campaign.imageAlt || campaign.title}
-                referrerPolicy="no-referrer"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = '/images/hero-elderly-relief.jpg';
-                }}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
+            <div className="h-48 relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#E4F3E9] via-[#F1F8F3] to-[#D9EDE0]">
+              {campaign.imageUrl ? (
+                <img
+                  src={campaign.imageUrl}
+                  alt={campaign.imageAlt || campaign.title}
+                  referrerPolicy="no-referrer"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = '/images/hero-elderly-relief.jpg';
+                  }}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              ) : (
+                <div className="w-full h-full flex flex-col items-center justify-center gap-2 p-4 text-center">
+                  <img
+                    src="/images/netaji-logo-full.png"
+                    alt="Netaji Subhash Chandra Bose Seva Samity"
+                    className="w-20 h-20 object-contain opacity-90 group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#063D2E]/80">
+                    {campaign.category} Initiative
+                  </span>
+                </div>
+              )}
               <div className="absolute top-3 right-3">{renderStatusBadge(status)}</div>
             </div>
           </div>
@@ -279,8 +292,8 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
 
                   <div className="relative aspect-[16/10] rounded-[36px] sm:rounded-[48px] overflow-hidden border-2 border-white shadow-[0_24px_56px_-16px_rgba(6,61,46,0.22)] bg-[#E4F3E9] group">
                     <img
-                      src="/images/blood-donation-tmh.jpg"
-                      alt="Netaji Subhash Chandra Bose Seva Samity blood donation and nutrition outreach"
+                      src="/images/about-community-homage.jpg"
+                      alt="Netaji Subhash Chandra Bose Seva Samity community outreach"
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#063D2E]/35 via-transparent to-transparent" />
@@ -417,57 +430,6 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
           </div>
         )}
 
-        {/* 3. COMPACT DARK-GREEN BOTTOM CTA BANNER */}
-        <Reveal delay={100}>
-          <div className="mt-12 bg-[#063D2E] border border-[#063D2E] rounded-[24px] overflow-hidden shadow-[0_22px_54px_-18px_rgba(6,61,46,0.38)]">
-            <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-7 p-7 sm:p-9 lg:px-11 lg:py-9 flex flex-col justify-center space-y-3 bg-gradient-to-br from-[#063D2E] via-[#074d3a] to-[#063D2E]">
-                <div className="flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-wider text-[#E4F3E9]/90">
-                  <span>Be A Part Of Our Mission</span>
-                  <span className="w-8 h-[1.5px] bg-[#1B9B65]" />
-                </div>
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
-                  Together We Can Make a Difference
-                </h2>
-                <p className="text-sm text-white/80 leading-relaxed max-w-xl">
-                  Join us in our campaigns and help build a caring and compassionate society.
-                </p>
-                <div className="flex flex-wrap items-center gap-3 pt-2">
-                  <button
-                    type="button"
-                    onClick={handleVolunteer}
-                    className="group bg-white text-[#063D2E] hover:bg-[#E4F3E9] font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition-all inline-flex items-center gap-2 cursor-pointer shadow-lg active:scale-95"
-                  >
-                    <span>Get Involved</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      router.push('/about');
-                      if (typeof window !== 'undefined') {
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      }
-                    }}
-                    className="group border border-white/35 text-white hover:bg-white/10 font-semibold text-xs sm:text-sm px-6 py-3 rounded-full transition-all inline-flex items-center gap-2 cursor-pointer"
-                  >
-                    <span>Learn More</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </button>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 relative min-h-[200px] lg:min-h-[220px] overflow-hidden bg-[#063D2E] group">
-                <img
-                  src="/images/urban-forestry.jpg"
-                  alt="Netaji Subhash Chandra Bose Seva Samity volunteers planting saplings together"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#063D2E] via-[#063D2E]/40 to-transparent pointer-events-none" />
-              </div>
-            </div>
-          </div>
-        </Reveal>
       </section>
 
       {/* Campaign Detail Modal */}
@@ -483,12 +445,22 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
             className="bg-white border border-[#DFE9E1] rounded-[28px] w-full max-w-2xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative h-64 sm:h-72 bg-[#E4F3E9] shrink-0">
-              <img
-                src={activeCampaign.imageUrl}
-                alt={activeCampaign.imageAlt || activeCampaign.title}
-                className="w-full h-full object-cover"
-              />
+            <div className="relative h-64 sm:h-72 bg-gradient-to-br from-[#E4F3E9] via-[#F1F8F3] to-[#D9EDE0] shrink-0">
+              {activeCampaign.imageUrl ? (
+                <img
+                  src={activeCampaign.imageUrl}
+                  alt={activeCampaign.imageAlt || activeCampaign.title}
+                  className="w-full h-full object-cover"
+                />
+              ) : (
+                <div className="w-full h-full flex flex-col items-center justify-center gap-2.5 p-6">
+                  <img
+                    src="/images/netaji-logo-full.png"
+                    alt="Netaji Subhash Chandra Bose Seva Samity"
+                    className="w-28 h-28 object-contain"
+                  />
+                </div>
+              )}
               <button
                 type="button"
                 onClick={() => setActiveCampaign(null)}

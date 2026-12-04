@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Campaign, PageTab } from '../types';
 import {
   ArrowRight,
+  Award,
   Calendar,
   ChevronLeft,
   ChevronRight,
@@ -14,6 +15,8 @@ import {
   MapPin,
   Newspaper,
   Users,
+  X,
+  ZoomIn,
 } from 'lucide-react';
 import { useModal } from '../context/ModalContext';
 import { ECONOMIC_WIRES_ARTICLE } from '../data/articleData';
@@ -31,6 +34,34 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   const router = useRouter();
   const modalContext = useModal();
   const [carouselIndex, setCarouselIndex] = useState(0);
+  const [activeCertificate, setActiveCertificate] = useState<{
+    title: string;
+    issuer: string;
+    date: string;
+    imageUrl: string;
+    imageAlt: string;
+  } | null>(null);
+
+  const certificates = [
+    {
+      title: 'Subhash Chandra Bose Icon Award 2025',
+      subtitle: 'Certificate of Honour of Appreciation — Social Work',
+      recipient: 'Soummodeep Dey',
+      issuer: 'NITI Aayog / MSME (Reg. UP/2023/0341583)',
+      date: '16 October 2025',
+      imageUrl: '/images/certificates/subhash-chandra-bose-icon-award-2025.jpg',
+      imageAlt: 'Subhash Chandra Bose Icon Award 2025 Certificate of Honour presented to Soummodeep Dey',
+    },
+    {
+      title: 'Swami Vivekananda Prerna Samman 2025',
+      subtitle: 'Best Debater in East Zone — Social, Youth Empowerment & Nationalism',
+      recipient: 'Soummodeep Dey',
+      issuer: 'StartupShiksha India Foundation (Recognised by Govt. of India)',
+      date: '07 November 2025',
+      imageUrl: '/images/certificates/swami-vivekananda-prerna-samman-2025.jpg',
+      imageAlt: 'Swami Vivekananda Prerna Samman 2025 certificate presented to Soummodeep Dey',
+    },
+  ];
 
   const campaigns = propCampaigns || modalContext.campaigns;
   const totalCampaigns = campaigns.length;
@@ -54,7 +85,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     { icon: Calendar, value: 'Est. 2002', label: 'Our Foundation' },
     { icon: Layers, value: '4 Core Drives', label: 'Health, Relief & Social Aid' },
     { icon: MapPin, value: 'Jamshedpur', label: 'East Singhbhum, Jharkhand' },
-    { icon: HeartHandshake, value: 'TMH Support', label: 'Blood & Patient Nutrition' },
+    { icon: HeartHandshake, value: 'TMH & MTMH Support', label: 'Tata Main Hospital & Meherbai Tata Memorial Hospital' },
   ];
 
   // Build 3 visible cards for the desktop carousel window while allowing seamless cycling through all campaigns
@@ -213,7 +244,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     <p className="font-display text-lg font-extrabold text-[#102D23] leading-tight">
                       {stat.value}
                     </p>
-                    <p className="text-xs text-[#68736D] mt-0.5 truncate">{stat.label}</p>
+                    <p className="text-xs text-[#68736D] mt-0.5 leading-snug">{stat.label}</p>
                   </div>
                 </div>
               </Reveal>
@@ -281,13 +312,28 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <Reveal key={campaign.id} delay={idx * 80}>
                 <article className="bg-white border border-[#DFE9E1] rounded-[22px] overflow-hidden flex flex-col h-full shadow-[0_10px_30px_-14px_rgba(6,61,46,0.1)] hover:shadow-[0_20px_44px_-14px_rgba(6,61,46,0.18)] hover:-translate-y-1 transition-all duration-300 group">
                   {/* Landscape Image (~48% card visual weight) */}
-                  <div className="h-44 sm:h-48 relative overflow-hidden bg-[#E4F3E9]">
-                    <img
-                      src={campaign.imageUrl}
-                      alt={campaign.imageAlt || campaign.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+                  <div className="h-44 sm:h-48 relative overflow-hidden bg-gradient-to-br from-[#E4F3E9] via-[#F1F8F3] to-[#D9EDE0]">
+                    {campaign.imageUrl ? (
+                      <>
+                        <img
+                          src={campaign.imageUrl}
+                          alt={campaign.imageAlt || campaign.title}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+                      </>
+                    ) : (
+                      <div className="w-full h-full flex flex-col items-center justify-center gap-2 p-4 text-center">
+                        <img
+                          src="/images/netaji-logo-full.png"
+                          alt="Netaji Subhash Chandra Bose Seva Samity"
+                          className="w-20 h-20 object-contain opacity-90 group-hover:scale-105 transition-transform duration-500"
+                        />
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#063D2E]/80">
+                          {campaign.category} Initiative
+                        </span>
+                      </div>
+                    )}
                     {campaign.status && (
                       <span className={`absolute top-3.5 right-3.5 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full shadow-xs border ${getStatusStyles(campaign.status)}`}>
                         <span className="w-1.5 h-1.5 rounded-full bg-current" />
@@ -441,6 +487,117 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
         </Reveal>
       </section>
+
+      {/* Honours & Certificates Section */}
+      <section className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 pt-2 pb-16">
+        <Reveal>
+          <div className="space-y-2 mb-7">
+            <div className="flex items-center gap-2.5">
+              <span className="w-6 h-[2.5px] rounded-full bg-[#087A4B]" />
+              <span className="text-xs font-bold uppercase tracking-wider text-[#087A4B]">
+                Recognition &amp; Honours
+              </span>
+            </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#102D23] tracking-tight">
+              National Awards &amp; Certificates
+            </h2>
+            <p className="text-sm sm:text-base text-[#68736D] max-w-2xl">
+              Honours recognizing our leadership’s dedication to social welfare, youth empowerment, and community service.
+            </p>
+          </div>
+        </Reveal>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {certificates.map((cert, idx) => (
+            <Reveal key={cert.title} delay={idx * 90}>
+              <article className="bg-white border border-[#DFE9E1] rounded-[24px] overflow-hidden shadow-[0_14px_40px_-16px_rgba(6,61,46,0.1)] hover:border-[#087A4B]/50 hover:shadow-[0_22px_50px_-16px_rgba(6,61,46,0.16)] transition-all duration-300 flex flex-col h-full">
+                <button
+                  type="button"
+                  onClick={() => setActiveCertificate(cert)}
+                  className="relative bg-[#F1F8F3] p-4 sm:p-5 border-b border-[#DFE9E1] group cursor-zoom-in text-left"
+                  aria-label={`View full certificate: ${cert.title}`}
+                >
+                  <img
+                    src={cert.imageUrl}
+                    alt={cert.imageAlt}
+                    className="w-full h-80 sm:h-96 object-contain mx-auto rounded-xl shadow-xs transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                  <span className="absolute bottom-6 right-6 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#063D2E]/90 text-white text-[11px] font-semibold shadow-sm">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                    <span>View Certificate</span>
+                  </span>
+                </button>
+
+                <div className="p-5 sm:p-6 space-y-2.5 flex-grow flex flex-col justify-between">
+                  <div className="space-y-1.5">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E4F3E9] text-[#063D2E] font-bold">
+                        <Award className="w-3.5 h-3.5 text-[#087A4B]" />
+                        <span>{cert.recipient}</span>
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-[#68736D] font-medium">
+                        <Calendar className="w-3.5 h-3.5 text-[#087A4B]" />
+                        <span>{cert.date}</span>
+                      </span>
+                    </div>
+                    <h3 className="font-display text-lg sm:text-xl font-extrabold text-[#102D23] leading-snug pt-1">
+                      {cert.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#68736D] leading-relaxed">
+                      {cert.subtitle}
+                    </p>
+                  </div>
+                  <p className="text-xs text-[#063D2E] font-semibold pt-2 border-t border-[#DFE9E1]/80">
+                    Issued by: {cert.issuer}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* Certificate Lightbox Modal */}
+      {activeCertificate && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeCertificate.title}
+          onClick={() => setActiveCertificate(null)}
+          className="fixed inset-0 z-50 bg-[#063D2E]/80 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative bg-white border border-[#DFE9E1] rounded-[24px] max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-5 sm:p-7 space-y-4"
+          >
+            <div className="flex items-start justify-between gap-4 border-b border-[#DFE9E1] pb-3">
+              <div>
+                <p className="text-xs font-bold text-[#087A4B]">
+                  {activeCertificate.issuer} • {activeCertificate.date}
+                </p>
+                <h2 className="font-display text-lg sm:text-xl font-extrabold text-[#102D23]">
+                  {activeCertificate.title}
+                </h2>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveCertificate(null)}
+                aria-label="Close certificate preview"
+                className="p-2 rounded-full bg-[#F6FAF7] text-[#102D23] hover:bg-[#E4F3E9] transition-colors cursor-pointer shrink-0"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            <div className="bg-[#F8FAF8] rounded-2xl border border-[#DFE9E1] p-3 flex justify-center">
+              <img
+                src={activeCertificate.imageUrl}
+                alt={activeCertificate.imageAlt}
+                className="max-h-[70vh] w-auto object-contain rounded-lg"
+              />
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
