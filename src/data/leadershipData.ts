@@ -91,6 +91,15 @@ export const GOVERNING_BODY_MEMBERS: Leader[] = [
     initials: 'SD',
     bio: 'Co-Founder spearheading youth mobilization, digital awareness, and strategic community development.',
   },
+  {
+    id: 'pramod-lal',
+    name: 'Shri Pramod Lal',
+    role: 'Advisor to Chief Patron & Chairman, Jharkhand Affairs',
+    initials: 'PL',
+    imageUrl: '/images/pramod-lal-portrait.jpg',
+    imageAlt: 'Shri Pramod Lal — Advisor to Chief Patron and Chairman, Jharkhand Affairs, Netaji Subhash Chandra Bose Seva Samity',
+    bio: 'Senior leader serving as Advisor to the Chief Patron and Chairman of Jharkhand Affairs, guiding the Samity’s civic coordination, statewide outreach, and community welfare initiatives across Jharkhand.',
+  },
 ];
 
 export const LEADERSHIP_MEMBERS: Leader[] = [...KEY_LEADERS, ...GOVERNING_BODY_MEMBERS];

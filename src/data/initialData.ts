@@ -22,7 +22,7 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     scheduleLabel: 'TMH Unit',
     description:
       'Organizing voluntary blood donation camps and direct fruit and nutrition distribution for patients and attendants at Tata Main Hospital (TMH), Meherbai Tata Memorial Hospital (MTMH), and regional health centers.',
-    imageUrl: '',
+    imageUrl: '/images/blood-donation-camp-real.jpg',
     imageAlt:
       'Netaji Subhash Chandra Bose Seva Samity blood donation drive and TMH patient nutrition distribution in Jamshedpur',
     location: 'TMH Unit, Jamshedpur',
@@ -35,7 +35,7 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     scheduleLabel: 'Seasonal Support',
     description:
       'Providing crucial financial aid, household provisions, and community support for the solemn marriage ceremonies of young women from economically distressed families.',
-    imageUrl: '',
+    imageUrl: '/images/daughters-marriage-real.jpg',
     imageAlt:
       'Netaji Subhash Chandra Bose Seva Samity mass marriage assistance ceremony providing wedding provisions in Jharkhand',
     location: 'East Singhbhum',
@@ -61,9 +61,9 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     scheduleLabel: '2023',
     description:
       'Working towards sustainable community development through environmental greening, youth mobilization, healthcare awareness, and grassroots welfare projects across Jharkhand.',
-    imageUrl: '',
+    imageUrl: '/images/community-development-initiatives.jpg',
     imageAlt:
-      'Netaji Subhash Chandra Bose Seva Samity youth volunteers planting saplings in Jharkhand',
+      'Community Development Initiatives logo — Netaji Subhash Chandra Bose Seva Samity',
     location: 'Jharkhand',
   },
 ];
