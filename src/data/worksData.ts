@@ -685,4 +685,22 @@ export const OUR_WORKS_ARCHIVE: WorkArchiveItem[] = [
       'Probir Pradhan',
     ],
   },
+  {
+    id: 'babar-khan-etv-bharat-jamshedpur-press-briefing',
+    title: 'Shri Babar Khan Addressing Press Briefing on Civic & Welfare Issues',
+    hindiHeadline: 'ईटीवी भारत प्रेस वार्ता — जमशेदपुर में जनहित एवं सामाजिक मुद्दों पर संबोधन',
+    publication: 'ETV Bharat (Jamshedpur)',
+    dateLabel: 'Media Briefing',
+    location: 'Jamshedpur, East Singhbhum, Jharkhand',
+    category: 'Heritage & Civic Tribute',
+    imageUrl: '/images/works/work-babar-khan-etv-bharat-jamshedpur.jpg',
+    imageAlt: 'Shri Babar Khan, National Vice President, addressing ETV Bharat media briefing in Jamshedpur',
+    summary:
+      'National Vice President Shri Babar Khan addressed an ETV Bharat media briefing in Jamshedpur, highlighting grassroots civic issues, community welfare priorities, and public representation across East Singhbhum.',
+    details: [
+      'Featured on ETV Bharat representing community voices and social welfare concerns in Jamshedpur.',
+      'Reaffirmed commitment to grassroots humanitarian relief, civic accountability, and community unity.',
+    ],
+    keyPeople: ['Shri Babar Khan (National Vice President)'],
+  },
 ];

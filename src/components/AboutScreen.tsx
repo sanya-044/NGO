@@ -204,13 +204,13 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
           {KEY_LEADERS.map((leader, idx) => (
             <Reveal key={leader.id} delay={idx * 90}>
               <article className="bg-white border border-[#DFE9E1] rounded-[24px] overflow-hidden shadow-[0_12px_32px_-14px_rgba(6,61,46,0.1)] hover:shadow-[0_22px_48px_-14px_rgba(6,61,46,0.18)] hover:-translate-y-1 hover:border-[#087A4B]/50 transition-all duration-300 flex flex-col h-full group">
-                {/* Large Consistent Portrait Container */}
-                <div className="aspect-[4/3] w-full bg-[#F1F8F3] overflow-hidden border-b border-[#DFE9E1]">
+                {/* Full Portrait Container */}
+                <div className="h-64 sm:h-72 w-full bg-[#F1F8F3] overflow-hidden border-b border-[#DFE9E1] flex items-center justify-center p-2">
                   {leader.imageUrl ? (
                     <img
                       src={leader.imageUrl}
                       alt={leader.imageAlt || leader.name}
-                      className="w-full h-full object-cover object-[center_15%] group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-contain rounded-xl group-hover:scale-[1.03] transition-transform duration-500"
                     />
                   ) : (
                     <div className="w-full h-full bg-gradient-to-br from-[#E4F3E9] to-[#F1F8F3] flex items-center justify-center p-6">
@@ -443,13 +443,21 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
                   }`}
                 >
                   {/* Unified Card Header (Avatar/Photo + Name + Designation) */}
-                  <div className={`flex items-center gap-4 ${isWideBottom ? 'md:shrink-0 md:max-w-sm' : ''}`}>
+                  <div className={`${idx === 0 ? 'flex flex-col gap-4' : `flex items-center gap-4 ${isWideBottom ? 'md:shrink-0 md:max-w-md' : ''}`}`}>
                     {leader.imageUrl ? (
-                      <div className={`rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-xs shrink-0 bg-[#E4F3E9] ${idx === 0 || isWideBottom ? 'w-[4.5rem] h-[4.5rem] lg:w-20 lg:h-20' : 'w-16 h-16'}`}>
+                      <div
+                        className={`rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-xs shrink-0 bg-[#F1F8F3] flex items-center justify-center p-1.5 ${
+                          idx === 0
+                            ? 'w-full h-56 sm:h-64'
+                            : isWideBottom
+                            ? 'w-28 h-28 sm:w-32 sm:h-32'
+                            : 'w-20 h-20'
+                        }`}
+                      >
                         <img
                           src={leader.imageUrl}
                           alt={leader.imageAlt || leader.name}
-                          className="w-full h-full object-cover object-top"
+                          className="w-full h-full object-contain rounded-xl"
                         />
                       </div>
                     ) : (
