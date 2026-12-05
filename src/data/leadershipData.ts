@@ -49,7 +49,7 @@ export const GOVERNING_BODY_MEMBERS: Leader[] = [
     name: 'Anand Bihari Dubey',
     role: 'National Vice President',
     initials: 'ABD',
-    imageUrl: '/images/anand-bihari-dubey-felicitation.jpg',
+    imageUrl: '/images/anand-bihari-dubey-portrait.jpg',
     imageAlt: 'Shri Anand Bihari Dubey - National Vice President, Netaji Subhash Chandra Bose Welfare Foundation',
     badges: [
       'Former Soldier, Indian Army',
