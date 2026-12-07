@@ -129,12 +129,12 @@ export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
   publisherName: 'The Economic Wires',
   sourceUrl:
     'https://www.theeconomicwires.com/article/rakeshwar-pandey-appointed-national-executive-president-of-netaji-subhash',
-  imageUrl: '/images/rakeshwar-pandey-article.jpg',
+  imageUrl: '/images/rakeshwar-pandey-speech.jpg',
   imageAlt:
-    'Hearty Congratulations to Shri Rakeshwar Pandey on being appointed as National Working President of Netaji Subhash Chandra Bose Welfare Foundation',
-  bodyImageUrl: '/images/rakeshwar-pandey-article.jpg',
+    'Shri Rakeshwar Pandey, National Executive President of Netaji Subhash Chandra Bose Welfare Foundation',
+  bodyImageUrl: '/images/about-community-homage.jpg',
   bodyImageAlt:
-    'Shri Rakeshwar Pandey appointed National Executive President of Netaji Subhash Chandra Bose Welfare Foundation',
+    'Netaji Subhash Chandra Bose Welfare Foundation leaders and community members paying floral tribute',
   mediaCoverageLinks: [
     {
       outlet: 'WeeklyHunt',
@@ -247,12 +247,12 @@ export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
   publisherName: 'The Economic Wires',
   sourceUrl:
     'https://www.theeconomicwires.com/article/netaji-subhas-chandra-bose-seva-samiti-strengthens-committee-appoints',
-  imageUrl: '/images/committee-dubey-article.jpg',
+  imageUrl: '/images/anand-bihari-dubey-felicitation.jpg',
   imageAlt:
-    'Heartiest Congratulations to Shri Anand Bihari Dubey on becoming Vice President of Netaji Subhash Chandra Bose Welfare Foundation',
-  bodyImageUrl: '/images/committee-dubey-article.jpg',
+    'Shri Anand Bihari Dubey, Vice President of Netaji Subhash Chandra Bose Welfare Foundation',
+  bodyImageUrl: '/images/anand-bihari-dubey-portrait.jpg',
   bodyImageAlt:
-    'Netaji Subhash Chandra Bose Welfare Foundation committee strengthening announcement',
+    'Shri Anand Bihari Dubey — Vice President, Netaji Subhash Chandra Bose Welfare Foundation',
   galleryImageUrl: '/images/committee-dubey-gallery.jpg',
   galleryImageAlt: 'Shri Anand Bihari Dubey greeting community members',
   sections: [
