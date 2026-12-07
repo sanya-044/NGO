@@ -611,57 +611,6 @@ export const AboutScreen: React.FC<AboutScreenProps> = () => {
           </div>
         </Reveal>
       </section>
-
-      {/* 7. YOUTH INSPIRATION & VIVEKANANDA JAYANTI FEATURE */}
-      <section className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 py-10">
-        <Reveal>
-          <div className="bg-white border border-[#DFE9E1] rounded-[28px] overflow-hidden shadow-[0_18px_48px_-16px_rgba(6,61,46,0.12)]">
-            <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
-              <div className="lg:col-span-6 p-6 sm:p-10 lg:p-12 space-y-5 order-2 lg:order-1">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E4F3E9] border border-[#DFE9E1] text-[#063D2E] font-bold text-xs">
-                  <Users className="w-3.5 h-3.5 text-[#087A4B]" />
-                  <span>Youth Awakening &amp; National Service</span>
-                </div>
-
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#102D23] tracking-tight leading-snug">
-                  Source of Inspiration for Youth: Service, Sacrifice &amp; Humanity
-                </h2>
-
-                <div className="space-y-3 text-sm sm:text-[15px] text-[#68736D] leading-relaxed">
-                  <p>
-                    Guided by the timeless ideals of Netaji Subhash Chandra Bose and Swami Vivekananda, the Samity organizes National Youth Day commemorations, civic tributes, and direct aid distribution for underprivileged families across Jamshedpur.
-                  </p>
-                  <p>
-                    Through collective participation of community elders, youth volunteers, and local leaders, every gathering turns remembrance into practical service—supporting the needy and inspiring the next generation toward nation-building.
-                  </p>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#063D2E] font-semibold">
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F6FAF7] border border-[#DFE9E1]">
-                    Youth Awakening (युवा जागरण)
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F6FAF7] border border-[#DFE9E1]">
-                    Social Service (समाज सेवा)
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F6FAF7] border border-[#DFE9E1]">
-                    Nation Building (राष्ट्र निर्माण)
-                  </span>
-                </div>
-              </div>
-
-              <div className="lg:col-span-6 bg-[#F1F8F3] p-4 sm:p-6 flex items-center justify-center order-1 lg:order-2 border-b lg:border-b-0 lg:border-l border-[#DFE9E1]">
-                <div className="w-full max-w-[520px] rounded-2xl overflow-hidden border border-[#DFE9E1] shadow-md bg-white">
-                  <img
-                    src="/images/about-youth-inspiration.jpg"
-                    alt="Netaji Subhash Chandra Bose Welfare Foundation Jamshedpur — Youth Inspiration & Swami Vivekananda Jayanti community service poster"
-                    className="w-full h-auto object-contain"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </section>
     </div>
   );
 };
