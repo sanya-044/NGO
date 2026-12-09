@@ -37,7 +37,7 @@ export const Footer: React.FC<FooterProps> = () => {
         {/* Brand Column */}
         <div className="lg:col-span-4 space-y-3.5">
           <div className="flex items-center gap-3 font-display font-bold text-base text-[#063D2E]">
-            <div className="w-14 h-14 shrink-0 flex items-center justify-center">
+            <div className="w-20 h-20 shrink-0 flex items-center justify-center">
               <img
                 src="/images/netaji-logo-full.png"
                 alt="Netaji Subhash Chandra Bose Welfare Foundation Official Logo"
