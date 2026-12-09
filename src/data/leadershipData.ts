@@ -71,20 +71,6 @@ export const GOVERNING_BODY_MEMBERS: Leader[] = [
     bio: 'National Vice President championing women empowerment, marriage assistance for daughters of the poor, and child welfare.',
   },
   {
-    id: 'nantu-sarkar',
-    name: 'Nantu Sarkar',
-    role: 'National Secretary & Samaj Sevak',
-    initials: 'NS',
-    bio: 'Dedicated social worker and National Secretary overseeing volunteer field operations and grassroots outreach.',
-  },
-  {
-    id: 'sourav-biswas',
-    name: 'Sourav Biswas',
-    role: 'National Spokesperson & Advisory Board',
-    initials: 'SB',
-    bio: 'National Spokesperson, National Secretary, and member of the Advisory Board driving institutional collaborations.',
-  },
-  {
     id: 'soummodeep-dey',
     name: 'Soummodeep Dey',
     role: 'Co-Founder',
