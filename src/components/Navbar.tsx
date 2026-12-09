@@ -66,7 +66,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
           onClick={handleNavClick}
           className="font-display font-bold text-[15px] sm:text-base md:text-[17px] text-[#102D23] flex items-center gap-3 tracking-tight hover:opacity-90 transition-opacity text-left cursor-pointer group shrink-0"
         >
-          <div className="w-11 h-11 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-200">
+          <div className="w-14 h-14 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-200">
             <img
               src="/images/netaji-logo-full.png"
               alt="Netaji Subhash Chandra Bose Welfare Foundation Official Logo"

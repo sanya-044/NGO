@@ -93,7 +93,22 @@ export const WorksScreen: React.FC = () => {
 
       {/* Works & Newspaper Clippings Grid */}
       <section className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-8 lg:px-10 space-y-8">
-        {filteredWorks.map((item, idx) => (
+        {filteredWorks.length === 0 ? (
+          <div className="bg-white border border-[#DFE9E1] rounded-[26px] p-10 sm:p-14 text-center space-y-3 shadow-[0_14px_40px_-16px_rgba(6,61,46,0.08)]">
+            <img
+              src="/images/netaji-logo-full.png"
+              alt="Netaji Subhash Chandra Bose Welfare Foundation"
+              className="w-20 h-20 object-contain mx-auto opacity-90"
+            />
+            <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#102D23]">
+              Press &amp; Work Archive Updating Soon
+            </h2>
+            <p className="text-sm text-[#68736D] max-w-md mx-auto">
+              Verified photographs and press reports will be published here shortly.
+            </p>
+          </div>
+        ) : (
+          filteredWorks.map((item, idx) => (
           <Reveal key={item.id} delay={idx * 60}>
             <article className="bg-white border border-[#DFE9E1] rounded-[26px] overflow-hidden shadow-[0_14px_40px_-16px_rgba(6,61,46,0.1)] hover:border-[#087A4B]/40 transition-all duration-300">
               <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
@@ -194,7 +209,8 @@ export const WorksScreen: React.FC = () => {
               </div>
             </article>
           </Reveal>
-        ))}
+        ))
+        )}
       </section>
 
       {/* Lightbox Modal for Full Newspaper Clipping */}
