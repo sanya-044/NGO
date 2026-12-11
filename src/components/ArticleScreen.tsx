@@ -675,9 +675,11 @@ export const ArticleScreen: React.FC = () => {
                   className="group flex items-start gap-3 p-2.5 rounded-xl bg-[#F8FAF8] hover:bg-[#F1F8F3] border border-[#DFE9E1] transition-colors"
                 >
                   <img
-                    src={featuredCampaign.imageUrl}
+                    src={featuredCampaign.imageUrl || '/images/netaji-logo-full.png'}
                     alt={featuredCampaign.imageAlt || featuredCampaign.title}
-                    className="w-16 h-14 rounded-lg object-cover shrink-0 border border-[#DFE9E1]"
+                    className={`w-16 h-14 rounded-lg shrink-0 border border-[#DFE9E1] ${
+                      featuredCampaign.imageUrl ? 'object-cover' : 'object-contain bg-white p-1'
+                    }`}
                   />
                   <div className="min-w-0">
                     <p className="text-xs font-bold text-[#102D23] group-hover:text-[#063D2E] leading-snug line-clamp-2">
