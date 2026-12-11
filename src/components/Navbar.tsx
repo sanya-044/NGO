@@ -21,7 +21,6 @@ export const Navbar: React.FC<NavbarProps> = () => {
     { label: 'About', href: '/about' },
     { label: 'Campaigns', href: '/campaigns' },
     { label: 'Mission Completed', href: '/mission-completed' },
-    { label: 'Our Works', href: '/works' },
     { label: 'Article', href: '/article' },
     { label: 'Contact', href: '/contact' },
   ];

@@ -75,11 +75,6 @@ export const Footer: React.FC<FooterProps> = () => {
               </Link>
             </li>
             <li>
-              <Link href="/works" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
-                Our Works
-              </Link>
-            </li>
-            <li>
               <Link href="/mission-completed" onClick={handleScroll} className="hover:text-[#063D2E] transition-colors cursor-pointer">
                 Mission Completed
               </Link>
