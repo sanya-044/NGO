@@ -20,6 +20,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Campaigns', href: '/campaigns' },
+    { label: 'Mission Completed', href: '/mission-completed' },
     { label: 'Our Works', href: '/works' },
     { label: 'Article', href: '/article' },
     { label: 'Contact', href: '/contact' },
@@ -79,7 +80,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
         </Link>
 
         {/* Desktop Navigation Links */}
-        <div className="hidden md:flex items-center gap-7 lg:gap-8">
+        <div className="hidden md:flex items-center gap-3 lg:gap-4">
           {navLinks.map((link) => {
             const isActive = getIsActive(link.href);
             return (
@@ -87,7 +88,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
                 key={link.href}
                 href={link.href}
                 onClick={handleNavClick}
-                className={`relative font-medium text-sm transition-colors duration-200 py-2 cursor-pointer ${
+                className={`relative whitespace-nowrap font-medium text-sm transition-colors duration-200 py-2 cursor-pointer ${
                   isActive
                     ? 'text-[#063D2E] font-bold'
                     : 'text-[#68736D] hover:text-[#063D2E]'

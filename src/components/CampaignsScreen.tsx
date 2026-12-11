@@ -567,11 +567,21 @@ export const CampaignsScreen: React.FC<CampaignsScreenProps> = ({
                   key={camp.id}
                   className="border border-[#DFE9E1] rounded-2xl overflow-hidden bg-[#F8FAF8]"
                 >
-                  <img
-                    src={camp.imageUrl}
-                    alt={camp.imageAlt || camp.title}
-                    className="w-full h-40 object-cover"
-                  />
+                  {camp.imageUrl ? (
+                    <img
+                      src={camp.imageUrl}
+                      alt={camp.imageAlt || camp.title}
+                      className="w-full h-40 object-cover"
+                    />
+                  ) : (
+                    <div className="w-full h-40 bg-gradient-to-br from-[#E4F3E9] via-[#F1F8F3] to-[#D9EDE0] flex items-center justify-center p-4">
+                      <img
+                        src="/images/netaji-logo-full.png"
+                        alt="Netaji Subhash Chandra Bose Welfare Foundation"
+                        className="w-20 h-20 object-contain"
+                      />
+                    </div>
+                  )}
                   <div className="p-4 space-y-1">
                     <span className="text-[10px] font-bold uppercase tracking-wider text-[#087A4B]">
                       {camp.status || 'Ongoing'} • {camp.location}
