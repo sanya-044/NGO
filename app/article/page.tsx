@@ -3,9 +3,9 @@ import type { Metadata } from 'next';
 import { ArticleScreen } from '@/src/components/ArticleScreen';
 
 export const metadata: Metadata = {
-  title: 'Press & Articles | Netaji Subhash Chandra Bose Welfare Foundation',
+  title: 'Press & Articles | Netaji Vidya Nirman Foundation',
   description:
-    'Read featured Economic Wires articles on Netaji Subhash Chandra Bose Welfare Foundation, Gautam De’s focus on social welfare, Rakeshwar Pandey’s appointment as National Executive President, and Anand Bihari Dubey’s appointment.',
+    'Read featured Economic Wires articles on Netaji Vidya Nirman Foundation, Gautam De’s focus on social welfare, Rakeshwar Pandey’s appointment as National Executive President, and Anand Bihari Dubey’s appointment.',
 };
 
 export default function ArticlePage() {

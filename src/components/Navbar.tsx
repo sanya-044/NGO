@@ -69,12 +69,12 @@ export const Navbar: React.FC<NavbarProps> = () => {
           <div className="w-[72px] h-[72px] sm:w-20 sm:h-20 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-200">
             <img
               src="/images/netaji-logo-full.png"
-              alt="Netaji Subhash Chandra Bose Welfare Foundation Official Logo"
+              alt="Netaji Vidya Nirman Foundation Official Logo"
               className="w-full h-full object-contain"
             />
           </div>
           <span className="leading-tight line-clamp-2 max-w-[190px] sm:max-w-[270px] lg:max-w-none">
-            Netaji Subhash Chandra Bose Welfare Foundation
+            Netaji Vidya Nirman Foundation
           </span>
         </Link>
 

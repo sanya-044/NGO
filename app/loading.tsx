@@ -5,12 +5,12 @@ export default function Loading() {
         <div className="w-16 h-16 animate-pulse flex items-center justify-center">
           <img
             src="/images/netaji-logo-full.png"
-            alt="Netaji Subhash Chandra Bose Welfare Foundation"
+            alt="Netaji Vidya Nirman Foundation"
             className="w-full h-full object-contain"
           />
         </div>
         <p className="text-xs font-semibold text-[#063D2E] tracking-wide">
-          Loading Netaji Subhash Chandra Bose Welfare Foundation...
+          Loading Netaji Vidya Nirman Foundation...
         </p>
       </div>
     </div>

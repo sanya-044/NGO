@@ -14,7 +14,7 @@ export const MISSION_COMPLETED_ITEMS: MissionCompletedItem[] = [
     title: 'Hospital Patient Fruit & Relief Distribution',
     category: 'Healthcare & Relief',
     location: 'Jamshedpur, Jharkhand',
-    description: 'Documented press report of direct fruit distribution and patient welfare support organized by Netaji Subhash Chandra Bose Welfare Foundation.',
+    description: 'Documented press report of direct fruit distribution and patient welfare support organized by Netaji Vidya Nirman Foundation.',
     imageUrl: '/images/mission-completed/mission-01.jpg',
     imageAlt: 'Cleaned newspaper clipping of hospital patient fruit distribution',
   },
