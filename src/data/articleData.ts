@@ -38,7 +38,7 @@ export interface FeaturedArticle {
 
 export const ECONOMIC_WIRES_ARTICLE: FeaturedArticle = {
   id: 'gautam-de-social-welfare',
-  title: 'Netaji Subhash Chandra Bose Welfare Foundation: Gautam De’s Focus on Social Welfare and Community Service',
+  title: 'Netaji Vidya Nirman Foundation: Gautam De’s Focus on Social Welfare and Community Service',
   shortTitle: 'Gautam De’s Focus on Social Welfare',
   category: '30UNDER30',
   publishedDate: 'November 26, 2026',
@@ -49,10 +49,10 @@ export const ECONOMIC_WIRES_ARTICLE: FeaturedArticle = {
     'https://www.theeconomicwires.com/article/netaji-subhas-chandra-bose-seva-samiti-gautam-des-focus-on-social-welfare',
   imageUrl: '/images/economic-wires-article.jpg',
   imageAlt:
-    'Netaji Subhash Chandra Bose Welfare Foundation: Gautam De’s Focus on Social Welfare and Community Service',
+    'Netaji Vidya Nirman Foundation: Gautam De’s Focus on Social Welfare and Community Service',
   bodyImageUrl: '/images/hero-elderly-relief.jpg',
   bodyImageAlt:
-    'Shri Gautam De and Netaji Subhash Chandra Bose Welfare Foundation members distributing relief in Jamshedpur',
+    'Shri Gautam De and Netaji Vidya Nirman Foundation members distributing relief in Jamshedpur',
   quoteText: '“Delhi Chalo” and “Give me blood, and I shall give you freedom”',
   quoteSource: 'Netaji Subhas Chandra Bose (cited in The Economic Wires feature, November 26, 2026)',
   sections: [
@@ -61,7 +61,7 @@ export const ECONOMIC_WIRES_ARTICLE: FeaturedArticle = {
       shortLabel: 'Social Welfare',
       segments: [
         {
-          text: 'Seeing poverty and the difficulties faced by underprivileged families influenced Mr. Gautam De, Founder-President and a guiding figure associated with Netaji Subhash Chandra Bose Welfare Foundation, to work in the social sector. The organisation’s profile describes his motivation as a commitment to helping people facing financial hardship and limited access to basic necessities. The Samiti was established around this objective, with a focus on human dignity, compassion, equality and public service.',
+          text: 'Seeing poverty and the difficulties faced by underprivileged families influenced Mr. Gautam De, Founder-President and a guiding figure associated with Netaji Vidya Nirman Foundation, to work in the social sector. The organisation’s profile describes his motivation as a commitment to helping people facing financial hardship and limited access to basic necessities. The Samiti was established around this objective, with a focus on human dignity, compassion, equality and public service.',
         },
       ],
     },
@@ -70,7 +70,7 @@ export const ECONOMIC_WIRES_ARTICLE: FeaturedArticle = {
       shortLabel: 'Mission & Work',
       segments: [
         {
-          text: 'The Netaji Subhash Chandra Bose Welfare Foundation draws inspiration from the ideals associated with Netaji Subhas Chandra Bose, including courage, discipline, national commitment and service. According to its stated mission, the organisation focuses on support for underprivileged families, educational assistance, food distribution and other community welfare activities. The Samiti says it aims to support people in need and encourage wider participation in social welfare, particularly around education, nutrition and basic assistance. Its stated approach places emphasis on collective effort, with volunteers and community members contributing to initiatives that respond to local needs.',
+          text: 'The Netaji Vidya Nirman Foundation draws inspiration from the ideals associated with Netaji Subhas Chandra Bose, including courage, discipline, national commitment and service. According to its stated mission, the organisation focuses on support for underprivileged families, educational assistance, food distribution and other community welfare activities. The Samiti says it aims to support people in need and encourage wider participation in social welfare, particularly around education, nutrition and basic assistance. Its stated approach places emphasis on collective effort, with volunteers and community members contributing to initiatives that respond to local needs.',
         },
       ],
     },
@@ -120,7 +120,7 @@ export const ECONOMIC_WIRES_ARTICLE: FeaturedArticle = {
 
 export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
   id: 'rakeshwar-pandey-national-executive-president',
-  title: 'Rakeshwar Pandey Appointed National Executive President of Netaji Subhash Chandra Bose Welfare Foundation',
+  title: 'Rakeshwar Pandey Appointed National Executive President of Netaji Vidya Nirman Foundation',
   shortTitle: 'Rakeshwar Pandey Appointed National Executive President',
   category: 'India News',
   publishedDate: 'November 13, 2026',
@@ -131,10 +131,10 @@ export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
     'https://www.theeconomicwires.com/article/rakeshwar-pandey-appointed-national-executive-president-of-netaji-subhash',
   imageUrl: '/images/rakeshwar-pandey-speech.jpg',
   imageAlt:
-    'Shri Rakeshwar Pandey, National Executive President of Netaji Subhash Chandra Bose Welfare Foundation',
+    'Shri Rakeshwar Pandey, National Executive President of Netaji Vidya Nirman Foundation',
   bodyImageUrl: '/images/about-community-homage.jpg',
   bodyImageAlt:
-    'Netaji Subhash Chandra Bose Welfare Foundation leaders and community members paying floral tribute',
+    'Netaji Vidya Nirman Foundation leaders and community members paying floral tribute',
   mediaCoverageLinks: [
     {
       outlet: 'WeeklyHunt',
@@ -183,7 +183,7 @@ export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
       shortLabel: 'Announcement',
       segments: [
         {
-          text: 'Kolkata/Jharkhand: The Netaji Subhash Chandra Bose Welfare Foundation has announced an important organisational decision aimed at strengthening its activities and expanding its presence at the national level. Under the leadership of the Samiti’s Founder and Founder-President, Mr. Gautam De, and with the decision and consent of the Central Committee, Mr. Rakeshwar Pandey has been appointed National Executive President of the organisation.',
+          text: 'Kolkata/Jharkhand: The Netaji Vidya Nirman Foundation has announced an important organisational decision aimed at strengthening its activities and expanding its presence at the national level. Under the leadership of the Samiti’s Founder and Founder-President, Mr. Gautam De, and with the decision and consent of the Central Committee, Mr. Rakeshwar Pandey has been appointed National Executive President of the organisation.',
         },
       ],
     },
@@ -228,7 +228,7 @@ export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
       shortLabel: 'Committee Wishes',
       segments: [
         {
-          text: 'The Central Committee of the Netaji Subhash Chandra Bose Welfare Foundation has extended its warm congratulations and best wishes to Mr. Rakeshwar Pandey on his appointment. The Committee has wished him a successful tenure and expressed hope that his leadership and experience will contribute to strengthening the organisation’s activities and advancing its stated objectives.',
+          text: 'The Central Committee of the Netaji Vidya Nirman Foundation has extended its warm congratulations and best wishes to Mr. Rakeshwar Pandey on his appointment. The Committee has wished him a successful tenure and expressed hope that his leadership and experience will contribute to strengthening the organisation’s activities and advancing its stated objectives.',
         },
       ],
     },
@@ -238,7 +238,7 @@ export const RAKESHWAR_PANDEY_ARTICLE: FeaturedArticle = {
 export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
   id: 'committee-anand-bihari-dubey',
   title:
-    'Netaji Subhash Chandra Bose Welfare Foundation Strengthens Committee, Appoints Anand Bihari Dubey as National Vice President',
+    'Netaji Vidya Nirman Foundation Strengthens Committee, Appoints Anand Bihari Dubey as National Vice President',
   shortTitle: 'Committee Strengthened & Anand Bihari Dubey Appointed VP',
   category: 'India News',
   publishedDate: 'September 14, 2026',
@@ -249,10 +249,10 @@ export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
     'https://www.theeconomicwires.com/article/netaji-subhas-chandra-bose-seva-samiti-strengthens-committee-appoints',
   imageUrl: '/images/anand-bihari-dubey-felicitation.jpg',
   imageAlt:
-    'Shri Anand Bihari Dubey, Vice President of Netaji Subhash Chandra Bose Welfare Foundation',
+    'Shri Anand Bihari Dubey, Vice President of Netaji Vidya Nirman Foundation',
   bodyImageUrl: '/images/anand-bihari-dubey-portrait.jpg',
   bodyImageAlt:
-    'Shri Anand Bihari Dubey — Vice President, Netaji Subhash Chandra Bose Welfare Foundation',
+    'Shri Anand Bihari Dubey — Vice President, Netaji Vidya Nirman Foundation',
   galleryImageUrl: '/images/committee-dubey-gallery.jpg',
   galleryImageAlt: 'Shri Anand Bihari Dubey greeting community members',
   sections: [
@@ -261,7 +261,7 @@ export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
       shortLabel: 'Committee Setup',
       segments: [
         {
-          text: 'JAMSHEDPUR, JHARKHAND — The Netaji Subhash Chandra Bose Welfare Foundation has strengthened its organisational framework with the formation of its committee under the leadership of patron Shri Gautam Dey. The development marks another step for the social organisation as it prepares to expand its community-oriented activities and undertake larger programmes in the coming period.',
+          text: 'JAMSHEDPUR, JHARKHAND — The Netaji Vidya Nirman Foundation has strengthened its organisational framework with the formation of its committee under the leadership of patron Shri Gautam Dey. The development marks another step for the social organisation as it prepares to expand its community-oriented activities and undertake larger programmes in the coming period.',
         },
       ],
     },
@@ -270,7 +270,7 @@ export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
       shortLabel: 'VP Appointment',
       segments: [
         {
-          text: 'As part of the new organisational arrangement, prominent social worker and respected community figure Shri Anand Bihari Dubey has been appointed as National Vice President of the Netaji Subhash Chandra Bose Welfare Foundation. The appointment took place in the presence of committee members and reflects the organisation’s focus on bringing experienced and socially active individuals into key responsibilities. Shri Anand Bihari Dubey is associated with social and community activities in Jamshedpur and is known for his engagement with people at the grassroots level. His new responsibility is expected to strengthen the Samiti’s efforts to connect with different sections of society and encourage wider participation in its welfare initiatives.',
+          text: 'As part of the new organisational arrangement, prominent social worker and respected community figure Shri Anand Bihari Dubey has been appointed as National Vice President of the Netaji Vidya Nirman Foundation. The appointment took place in the presence of committee members and reflects the organisation’s focus on bringing experienced and socially active individuals into key responsibilities. Shri Anand Bihari Dubey is associated with social and community activities in Jamshedpur and is known for his engagement with people at the grassroots level. His new responsibility is expected to strengthen the Samiti’s efforts to connect with different sections of society and encourage wider participation in its welfare initiatives.',
         },
       ],
     },
@@ -297,7 +297,7 @@ export const COMMITTEE_STRENGTHENING_ARTICLE: FeaturedArticle = {
       shortLabel: 'Future Programmes',
       segments: [
         {
-          text: 'With the committee now taking shape, the Netaji Subhash Chandra Bose Welfare Foundation is preparing to organise several major programmes in Jamshedpur and other areas. The upcoming initiatives are expected to focus on community welfare, social awareness, youth participation and support for people who need assistance. The organisation intends to use these programmes to create a stronger platform for collective social action. The appointment of Anand Bihari Dubey is also being seen as part of this broader expansion. With his community presence and social engagement, the organisation expects him to contribute to strengthening coordination among members and expanding outreach. The leadership has reiterated the importance of collective participation and working together beyond individual interests. The Samiti’s renewed organisational focus comes at a time when community-based initiatives remain important in addressing local social needs. By combining experienced leadership with wider participation, the organisation aims to build a sustained programme of activities rather than focusing only on individual events. For Jamshedpur, the development represents an effort to bring social workers, community representatives and volunteers onto a common platform. With the newly formed committee, continued guidance from Gautam Dey and the appointment of Anand Bihari Dubey as National Vice President, the Netaji Subhash Chandra Bose Welfare Foundation is looking ahead to a new phase of social engagement, larger public programmes and community-focused work in Jharkhand.',
+          text: 'With the committee now taking shape, the Netaji Vidya Nirman Foundation is preparing to organise several major programmes in Jamshedpur and other areas. The upcoming initiatives are expected to focus on community welfare, social awareness, youth participation and support for people who need assistance. The organisation intends to use these programmes to create a stronger platform for collective social action. The appointment of Anand Bihari Dubey is also being seen as part of this broader expansion. With his community presence and social engagement, the organisation expects him to contribute to strengthening coordination among members and expanding outreach. The leadership has reiterated the importance of collective participation and working together beyond individual interests. The Samiti’s renewed organisational focus comes at a time when community-based initiatives remain important in addressing local social needs. By combining experienced leadership with wider participation, the organisation aims to build a sustained programme of activities rather than focusing only on individual events. For Jamshedpur, the development represents an effort to bring social workers, community representatives and volunteers onto a common platform. With the newly formed committee, continued guidance from Gautam Dey and the appointment of Anand Bihari Dubey as National Vice President, the Netaji Vidya Nirman Foundation is looking ahead to a new phase of social engagement, larger public programmes and community-focused work in Jharkhand.',
         },
       ],
     },

@@ -6,10 +6,10 @@ import { Footer } from '@/src/components/Footer';
 import { ModalProvider } from '@/src/context/ModalContext';
 
 export const metadata: Metadata = {
-  title: 'Netaji Subhash Chandra Bose Welfare Foundation | Grassroots Social Welfare',
+  title: 'Netaji Vidya Nirman Foundation | Grassroots Social Welfare',
   description: 'Established in 2002 in Jamshedpur, Jharkhand. Dedicated to blanket distribution, blood donation drives, hospital patient aid, and marriage support for daughters of the poor.',
   keywords: [
-    'Netaji Subhash Chandra Bose Welfare Foundation',
+    'Netaji Vidya Nirman Foundation',
     'Netaji Foundation Jamshedpur',
     'NGO Jharkhand',
     'Community Development',
@@ -17,18 +17,18 @@ export const metadata: Metadata = {
     'Tata Main Hospital Aid',
     'Blanket Donation Drive'
   ],
-  authors: [{ name: 'Netaji Subhash Chandra Bose Welfare Foundation' }],
+  authors: [{ name: 'Netaji Vidya Nirman Foundation' }],
   icons: {
     icon: '/images/netaji-logo-full.png',
     shortcut: '/images/netaji-logo-full.png',
     apple: '/images/netaji-logo-full.png',
   },
   openGraph: {
-    title: 'Netaji Subhash Chandra Bose Welfare Foundation | Grassroots Social Welfare',
+    title: 'Netaji Vidya Nirman Foundation | Grassroots Social Welfare',
     description: 'Established in 2002 in Jamshedpur, Jharkhand. Dedicated to blanket distribution, blood donation drives, hospital patient aid, and marriage support for daughters of the poor.',
     type: 'website',
     locale: 'en_IN',
-    siteName: 'Netaji Subhash Chandra Bose Welfare Foundation'
+    siteName: 'Netaji Vidya Nirman Foundation'
   }
 };
 
